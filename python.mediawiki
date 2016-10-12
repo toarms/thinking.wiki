@@ -1,0 +1,26 @@
+== install ==
+win7: pip install [module] | [path/module]
+
+
+== django project ==
+[https://www.zhihu.com/question/20176461 有什么好的django开源项目值得参考]
+[http://www.django-cms.org/en/ django-cms]
+[https://askbot.com/ askbot]
+[https://www.surveymonkey.com surveymonkey]
+
+[https://www.djangosites.org/ djangosites]
+
+=== 论坛  ===
+[http://misago-project.org/ misago]
+[https://code.djangoproject.com/wiki/ForumAppsComparison FroumAppsComparison]
+
+== doc ==
+[https://docs.python.org/2/faq/design.html Python design]
+[http://www.bogotobogo.com/python/files/pytut/Python%20Essential%20Reference,%20Fourth%20Edition%20(2009).pdf python essential reference]
+[http://python3-cookbook.readthedocs.org/zh_CN/latest/c04/p09_iterate_over_combination_or_permutation.html cookbook]
+
+[http://celery.readthedocs.org/en/latest/internals/guide.html#philosophy celery philosophy]
+
+== tools ==
+[https://pypi.python.org/pypi/pytesseract python ocr]
+[https://rg3.github.io/youtube-dl/ youtube downloader]
