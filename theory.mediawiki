@@ -1,0 +1,45 @@
+== 无线 ==
+[http://gen.lib.rus.ec/ 天线相关电子书]
+
+== 信号处理 == 
+[http://person.hst.aau.dk/enk/ST8/wavelet_tutotial.pdf the wavelet tutorial]
+
+[http://gtwavelet.bme.gatech.edu/wp/kidsA.pdf wavelets for kids]
+[http://www.zhihu.com/question/22864189 能不能通俗的讲解下傅立叶分析和小波分析之间的关系？]
+[http://www.zhihu.com/question/20105576 白噪声原理]
+
+[http://worrydream.com/refs/Shannon%20-%20A%20Mathematical%20Theory%20of%20Communication.pdf 香农: 通信的数学理论]
+[http://www.zhihu.com/question/27068465 香农的信息论究竟在牛在哪里？]
+[http://www.zhihu.com/question/22422121 如何用通俗的语言解释卡尔曼滤波器？]
+
+
+== 数学 ==
+[https://math.byu.edu/~grant/courses/history.pdf Math History]
+[http://www.jstor.org/stable/107813?seq=1#page_scan_tab_contents On a Method of Expressing by Signs the Action of Machinery]
+
+'''eUclid'''
+[http://www.wilbourhall.org/pdfs/heath_euclid_ii.pdf euclid ii]
+
+'''machine'''
+[http://arxiv.org/pdf/1504.04798.pdf HEINRICH BEHMANN’S 1921 LECTURE ON THE DECISION PROBLEM AND THE ALGEBRA OF LOGIC]
+
+'''Algebra'''
+[http://www.math.ubc.ca/~cass/courses/m446/diophantus.pdf diophantus_1910]
+[http://www-irma.u-strasbg.fr/~schappa/NSch/Publications_files/1998cBis_Dioph.pdf dioph_2005]
+
+'''Set theory'''
+[https://math.byu.edu/~grant/courses/cantor1874.pdf On a Property of the Class of all Real Algebraic Numbers]
+[http://settheory.net/ settheory.net]
+
+== 计算机  ==
+[http://www.linfo.org/thompson.html thompson: bottom up]
+
+[https://www.enseignement.polytechnique.fr/informatique/ARCHIVES/IF/03/pi/levy2/fischer-galler.pdf An improved equivalence algorithm]
+[http://www.cs.cmu.edu/~guna/15-123S11/Lectures/Lecture11.pdf  double linked list]
+[http://www.deeplearningbook.org/contents/part_basics.html deep learning book]
+
+[https://leohxj.gitbooks.io/a-programmer-prepares/content/programmer-basic/character-encoding.html 程序员自我修养]
+
+== 音乐 ==
+[https://en.wikipedia.org/wiki/Percy_Goetschius Geoetschius]
+[http://michaeljgoodnight.com/_Memes%20Books/Tiferet/Piston%20Walter_Counterpoint%20(1970).pdf piston Walter: Counterpoint(1970)]
