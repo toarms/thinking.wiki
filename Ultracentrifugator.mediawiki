@@ -1,0 +1,13 @@
+== 理论 ==
+[https://en.wikipedia.org/wiki/Ultracentrifuge wiki:ultracentrifuge]
+[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC2711687/ ncbi:Analytical Ultracentrifugation]
+
+== virus ==
+[http://www.ncbi.nlm.nih.gov/pmc/articles/PMC376045/pdf/jvirol00293-0058.pdf Centrifugal Sedimentation of Virus Particles for Electron ...]
+[http://www.aslo.org/books/mave/MAVE_166.pdf Purification of viruses by centrifugation]
+
+== 工具 ==
+[http://www.rcgroups.com/forums/showthread.php?t=240993 rcgroup电机制作]
+
+== 超滤 ==
+[http://www.merckmillipore.com/CN/zh/product/Amicon-Ultra-15%EF%BC%8CPLHK-Ultracel-PL-%E8%B6%85%E6%BB%A4%E8%86%9C%EF%BC%8C100%C2%A0kDa,MM_NF-UFC910024?bd=1 Amicon Ultra-15，PLHK Ultracel-PL 超滤膜，100 kDa]
