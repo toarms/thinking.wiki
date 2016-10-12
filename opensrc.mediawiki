@@ -1,0 +1,14 @@
+== opensource ==
+[http://www.fftw.org/ fftw]
+[http://www.gnu.org/software/gsl/ gsl]
+
+[http://www.blogs.soctel.in/cross-compiling-vlc-for-arm/ vlc cross compiling]
+
+'''forum'''[https://www.zhihu.com/question/21225993 v2ex related]
+[http://wiki.ubuntu.com.cn/Aria2 aria2]
+[http://devrel.qiniucdn.com/data/20110108115153/index.html v2ex introduction]
+
+'''音视频'''[http://www.aegisub.org/ aegisub]
+
+== hardware tools ==
+[https://en.wikipedia.org/wiki/Comparison_of_EDA_software EDA 比较]
