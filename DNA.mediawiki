@@ -1,0 +1,55 @@
+== papers ==
+[http://profiles.nlm.nih.gov/SC/Views/Exhibit/documents/doublehelix.html The Francis Crick Papers]
+[http://libraries.ucsd.edu/speccoll/findingaids/mss0660.html Francis Crick Personal Papers, 1938 - 2007]
+[http://www.packer34.freeserve.co.uk/rememberingfranciscrickacelebration.htm rememberingfranciscrickacelebration]
+
+[http://www.nature.com/nature/dna50/archive.html  Double helix: 50 years of 脱氧核糖核酸, Nature]
+
+'''CRISPR'''
+[http://zlab.mit.edu/publications.html 张峰lab]
+
+== ngs software tools ==
+[https://www.biostars.org/p/8685/ Which Are The Best Collections Of Bioinformatics Tools For Ngs Analysis ]
+
+[http://clusterflow.io/ clusterflow]
+
+== ngs hardware tools ==
+[http://digitalassets.lib.berkeley.edu/roho/ucb/text/ berkeley文档,包括schachman:离心机]
+[https://books.google.com/books?id=zigSBQAAQBAJ&hl=zh-CN&source=gbs_book_other_versions ultracentrifugation in biochemistry Google]
+
+== project ==
+[http://www.broadinstitute.org/science/projects/gscid/genomic-sequencing-center-infectious-diseases gscid]
+[http://openpcr.org/ openpcr]
+[http://forum.biohack.me/ biohack.me]
+[http://biocurious.org/ biocurious.org]
+[http://diybio.org/ diybio]
+[http://genspace.org/ genspace]
+
+[https://hackaday.com/2013/09/23/openfuge-an-open-source-centrifuge/ open-fuge]
+[http://forum.arduino.cc/index.php?topic=202640.0 hack ad HDD to create a entrifuge]
+[http://www.gaudi.ch/GaudiLabs/?page_id=2 Gaudi Labs]
+
+[http://hackteria.org/wiki/index.php/DIY_microscopy Diy microscopy]
+
+[http://biocurious.org/projects/ biocrious 项目]
+
+
+[http://www2.mlo-online.com/features/201112/tips-from-the-clinical-experts/the-quest-for-the-500-dollar-home-molecular-biology-laboratory.aspx The quest for the $500 home lab]
+
+[http://www.cell.com/pb-assets/journals/research/cell/cell8923.pdf CELL: Rapid, Low-Cost Detection of Zika Virus Using Programmable Biomolecular Components]
+== 开源 ==
+[https://github.com/broadinstitute/viral-ngs broadinstitute viral ngs]
+[https://www.broadinstitute.org/science/projects/gscid/genomic-sequencing-center-infectious-diseases gscid]
+
+== medical ==
+[http://news.bioon.com/article/6676255.html 巴尔的摩的免疫工程疗法]
+
+[http://www.nature.com/nm/journal/vaop/ncurrent/pdf/nm.4184.pdf zika现有药物治疗]
+[http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.4184.html 2]
+
+== other ==
+[http://www.zoo.ox.ac.uk/people/view/wang_h.htm wanghui主页]
+[http://www.sibet.cas.cn/xshd/201503/t20150310_4319865.html 学术报告——运用高通量测序技术检测和研究病毒]
+[https://www.illumina.com/content/dam/illumina-marketing/documents/products/research_reviews/viral_detection_research_review.pdf illumina virus]
+[http://vddc.ucsf.edu/Publications/viral-pathogen-discovery-chiu.pdf pathogen discovery chiu]
+[http://www.ncbi.nlm.nih.gov/pubmed/22153843 zhang T]
