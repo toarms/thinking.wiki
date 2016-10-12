@@ -1,0 +1,149 @@
+== B ==
+
+[http://c2.com/cgi/wiki?FundamentalConceptsInProgrammingLanguages Fundamentoal Concepts In Programming Languages]
+[https://www.computer.org/csdl/proceedings/afips/1969/5073/00/50730557.pdf BCPL: A tool for...]
+[https://www.bell-labs.com/usr/dmr/www/kbman.html b manual]
+[https://www.bell-labs.com/usr/dmr/www/chist.html The development of C]
+[http://heim.ifi.uio.no/~inf2270/programmer/historien-om-C.pdf PDF]
+
+'''algo 60'''
+[http://www.math.bas.bg/bantchev/place/algol60.html algo60 intro]
+[http://www.masswerk.at/algol60/ algol60 references]
+[http://www.gnu.org/software/marst/ gnu algo60 to c translator]
+
+'''Lisp'''
+[http://press.princeton.edu/titles/291.html 	Introduction to Mathematical Logic]
+[https://www.brinckerhoff.org/clements/csc530-sp09/Readings/mccarthy-1960.pdf mccarthy 1960]
+[http://www.paulgraham.com/icad.html Revenge of the Nerds]
+[http://www.paulgraham.com/onlisp.html onLisp]
+[http://www.gnu.org/software/gcl/ gnu gcl]
+[http://www.ruanyifeng.com/blog/2010/10/why_lisp_is_superior.html why list is superior]
+[https://cse.sc.edu/~mgv/csce531sp13/Mccarthy-Lisp60.pdf Recursive functions of symbolic expressions and their computation by machine]
+[http://www.cs.cornell.edu/selman/cs672/readings/mccarthy-upd.pdf programs with common sense]
+[http://buhoz.net/public/libros/programming/Structure.And.Interpretation.Of.Computer.Programs.2ed.pdf structure and Interpretation of computer programs]
+[http://ryanflannery.net/research/logic-notes/Church-CalculiOfLambdaConversion.pdf The Calculi of Lambda-Conversion]
+
+[http://ryanflannery.net/research/logic-notes/Church-CalculiOfLambdaConversion.pdf CalculiOfLambdaConversion]
+[https://books.google.com/books?hl=zh-CN&lr=&id=KCOuGztKVgcC&oi=fnd&pg=PA1&dq=The+Calculi+of+Lambda-Conversion&ots=rE6WFzCBQA&sig=gKT1XOlv944ofRjqCsSNxm9U70A#v=onepage&q=The%20Calculi%20of%20Lambda-Conversion&f=false The Calculi of Lambda-conversion]
+'''ML'''
+[https://en.wikipedia.org/wiki/ML_(programming_language) ML language]
+[https://www.trevisrothwell.com/2015/06/ Lisp,ML,C]
+
+'''APL'''
+[https://en.wikipedia.org/wiki/APL_(programming_language) APL wiki]
+[http://aplwiki.com/LearnApl/IntroducingApl Tutorial]
+[http://www.softwarepreservation.org/projects/apl/Books/APROGRAMMING%20LANGUAGE A Programming Language]
+
+'''Forth'''
+[http://www.hcsw.org/reading/forth.txt forth]
+
+== C ==
+'''preprocessor'''
+[http://www.spinellis.gr/blog/20060626/ preprocessor algrithm]
+
+== F&Q ==
+[http://c-faq.com/ c FAQ]
+[http://www.frlp.utn.edu.ar/materias/internetworking/apuntes/comp.lang.c%20FAQ/complangcfaq.pdf FAQ_PDF]
+[http://www.pixelbeat.org/programming/gcc/format_specs.html format specs]
+
+== Data Structure ==
+=== linked list ===
+[http://isis.poly.edu/kulesh/stuff/src/klist/ Linux Kernel Linked List Explained]
+
+'''Integer'''
+[http://web.mit.edu/15.053/www/AMP-Chapter-09.pdf integer programming]
+
+=== data ===
+[http://www.linuxjournal.com/article/5783 Writing Portable Device Drivers]
+[http://stackoverflow.com/questions/16947492/looking-for-a-bitmap-implementation-api-in-linux-c bitmap implementation api in linux c]
+[http://www.catb.org/esr/structure-packing/ structure packing]
+[http://www.catb.org/esr/time-programming/ Time, Clock, and Calendar Programming In C]
+
+== API ==
+'''libs'''
+[https://www.gnu.org/software/gnulib/ gnulib]
+
+[http://www.cnblogs.com/Anker/p/3265058.html epoll]
+[https://segmentfault.com/a/1190000003063859 poll epoll]
+
+'''Reentrant'''
+[http://www.unix.org/whitepapers/reentrant.html posix.1c reentrant]
+
+'''regex'''
+[http://www.pcre.org/ PCRE]
+[https://www.gnu.org/software/gnulib/manual/html_node/posix_002degrep-regular-expression-syntax.html#posix_002degrep-regular-expression-syntax  GNU regex]
+
+'''hash'''
+[http://troydhanson.github.io/uthash/ uthash]
+
+-------------------------
+
+== malloc ==
+[http://gee.cs.oswego.edu/dl/html/malloc.html A Memory Allocator]
+[http://www.cs.northwestern.edu/~pdinda/ics-s05/doc/dsa.pdf Dynamic Storage Allocation: A Survey and Critical Review ]
+[http://stackoverflow.com/questions/12825148/what-is-the-meaning-of-the-term-arena-in-relation-to-memory term:arena]
+[https://www.cs.rice.edu/~javaplt/311/Readings/wilson92uniprocessor.pdf wilson:uniprocessor memory tech]
+
+[https://sploitfun.wordpress.com/2015/02/10/understanding-glibc-malloc/ Understanding glibc malloc]
+[https://jipanyang.wordpress.com/tag/memory-chunks/ GLibc malloc internal (1): arena, bin, chunk and sub heap]
+[https://www.blackhat.com/presentations/bh-usa-07/Ferguson/Whitepaper/bh-usa-07-ferguson-WP.pdf understanding malloc by break]
+
+[http://elinux.org/Memory_Debuggers wiki:Memory debuggers]
+
+[http://www.ibm.com/developerworks/library/l-kernel-memory-access/ IBJ: kernel memory access]
+
+[http://stackoverflow.com/questions/6083337/overriding-malloc-using-the-ld-preload-mechanism overriding malloc using ld_preload]
+[https://github.com/arhuaco/ram-is-mine/blob/master/src/ram_is_mine.c GITHUB: ram_is_mine]
+
+'''kernel'''
+[https://www.kernel.org/doc/Documentation/kmemleak.txt kmemleak doc]
+
+== tools ==
+'''内存''' [http://www.canonware.com/jemalloc/ jemalloc][http://goog-perftools.sourceforge.net/doc/tcmalloc.html tcmalloc]
+[https://www.ibm.com/developerworks/cn/linux/l-cn-valgrind/ IBM:如何使用valgrind]
+[https://github.com/gperftools/gperftools gperftools]
+[http://www.hoard.org/ hoard]
+
+'''测试''' [http://cunit.sourceforge.net/index.html cunit]
+[https://libcheck.github.io/check/ check]
+
+'''静态分析'''[https://en.wikipedia.org/wiki/List_of_tools_for_static_code_analysis#C 静态分析工具列表(splint)] [http://stackoverflow.com/questions/632057/c-c-free-alternative-to-lint c free alternative to lint]
+
+'''动态分析''' 
+[https://en.wikipedia.org/wiki/Dynamic_program_analysis wiki]
+
+'''trace'''
+[http://www.brendangregg.com/flamegraphs.html flamegraphs]
+[https://sourceware.org/binutils/docs/binutils/addr2line.html addr2line]
+
+'''Stack'''
+[http://www.nongnu.org/libunwind/ libunwind]
+
+
+=== Code Example ===
+'''whitelist'''
+[http://opensource.apple.com/source/clamav/clamav-158/clamav.Bin/clamav-0.98/clamav-milter/ apple whitelist.c]
+
+== linker, loader ==
+[https://cseweb.ucsd.edu/~gbournou/CSE131/the_inside_story_on_shared_libraries_and_dynamic_loading.pdf inside of shared & dynamic loading ]
+[https://www.akkadia.org/drepper/dsohowto.pdf howto write shared library]
+[https://www.cs.cmu.edu/afs/cs/academic/class/15213-f10/www/lectures/11-linking.pdf cmu:linking]
+
+[http://stackoverflow.com/questions/262439/create-a-wrapper-function-for-malloc-and-free-in-c/262481#262481 StackOverflow:wrapper for malloc]
+[http://optumsoft.com/dangers-of-using-dlsym-with-rtld_next/ dangers of RTDL]
+
+[http://www.cs.cmu.edu/afs/cs/academic/class/15213-s03/src/interposition/mymalloc.c interpsition: mymalloc.c]
+
+== 同步 ==
+[https://lwn.net/Articles/508991/ ACCESS_ONCE]
+[http://www.open-std.org/jtc1/sc22/wg21/docs/papers/2015/n4444.html linux memory model]
+[https://www.kernel.org/doc/Documentation/memory-barriers.txt linux memory-barriers]
+
+[https://github.com/google/ktsan/wiki/READ_ONCE-and-WRITE_ONCE why READ_ONCE and WRITE_ONCE]
+
+[https://gcc.gnu.org/onlinedocs/gcc-4.6.4/gcc/Atomic-Builtins.html Gcc buildin atomic function]
+[https://lwn.net/Articles/267968/ linux spinlock实现]
+
+== Other ==
+[https://www.recurse.com/blog/5-learning-c-with-gdb learning c with gdb]
+[http://www.kcomputing.com/volatile.html why volatile ?]
