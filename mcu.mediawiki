@@ -1,0 +1,97 @@
+== ARM ==
+==== architecture ====
+[http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0801b/IBAIEGDJ.html A64, A32, and T32 instruction set]
+[http://www.arm.com/zh/about/company-profile/milestones.php arm milestones]
+
+[http://liris.cnrs.fr/~mmrissa/lib/exe/fetch.php?media=armv7-a-r-manual.pdf ARMv7-AR manual]
+
+'''Assembly'''
+[http://www.peter-cockerell.net/aalp/html/frames.html ARM programming:instruction set]
+[http://www.toves.org/books/arm/ ARM assemble:addressing mode]
+[http://www.davespace.co.uk/arm/introduction-to-arm/registers.html Introduction to ARM: Registers]
+[http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.dui0204i/Cjagjjbc.html RealView Compilation Tools Assembler Guide]
+
+-------------------------
+
+==== DOCS ====
+[http://infocenter.arm.com/help/index.jsp?topic=/com.arm.doc.ddi0403e.b/index.html ARMv7 architecture reference manual]
+[http://state-machine.com/doc/articles.html#ARM Building Bare-Metal ARM7/ARM9 Systems With GNU]
+[https://community.arm.com/docs/DOC-7261 ARM资源指南 ]
+[https://silver.arm.com/download/ARM_and_AMBA_Architecture/AR551-DA-70001-r0p0-01rel0/IHI0031C_debug_interface_as.pdf ARM Debug Interface v5 Architecture Specification]
+[http://www.rigwit.co.uk/ARMBook/slides/slides03.pdf ARMBOOK:addressing mode]
+
+'''books'''
+[http://mazsola.iit.uni-miskolc.hu/~drdani/docs_arm/36_Elsevier-ARM_Sy.pdf arm system develop's guide]
+
+'''bring up '''
+[http://www.ese.wustl.edu/~xuan.zhang/ese566_files/slides/lec21.pdf ARM Cortex M0 Basics ]
+
+----------------------
+
+==== Tools ====
+[https://launchpad.net/gcc-arm-embedded arm-gcc]
+[http://blog.atollic.com/how-good-is-the-gnu-gcc-c/c-compiler-as-a-tool-for-arm-cortex-m-development gnu gcc arm-cortex-m]
+[https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools arm cortex-M  tools]
+[https://wiki.archlinux.org/index.php/working_with_the_serial_console linux seriel tools]
+[http://cs.usfca.edu/~cruse/cs630f08/uart.c uart for linux]
+[http://lsub.org/ls/export/jtag.pdf jtag fs]
+
+'''objdump'''
+[https://answers.launchpad.net/gcc-arm-embedded/+question/242626 objdump armv7]
+
+'''Disassemly'''
+[http://www.capstone-engine.org/ CapStone]
+[https://github.com/toarms/snowman snowman]
+[http://reverseengineering.stackexchange.com/questions/1791/are-there-any-arm-disassemblers-that-provide-structured-output disassembly arm]
+
+[http://theanine.io/notes/cortex_cmsis/ Getting Started with Cortex M0/0+/3, CMSIS, and GNU Tools]
+[https://en.wikipedia.org/wiki/List_of_ARM_Cortex-M_development_tools list of ARM Cortex-M tools]
+
+[http://www.nuvoton.com.cn/hq/support/tool-and-software/development-tool-hardware/programmer/?__locale=en 新塘nu-link]
+
+==== Interrupt ====
+[https://community.arm.com/docs/DOC-2607 A Beginner’s Guide on Interrupt Latency - and Interrupt Latency of the ARM® Cortex®-M processors]
+
+=== Synchronization & Atomic ===
+[http://infocenter.arm.com/help/topic/com.arm.doc.dht0008a/DHT0008A_arm_synchronization_primitives.pdf arm synchronization primitives]
+
+==== SWD ====
+[http://www.ti.com/lit/wp/spmy004/spmy004.pdf ti swd]
+[http://www.nuvoton.com/resource-files/AN0001_NuMicro_Cortex-M_Code_Protection_EN_V1.00.pdf nu protection]
+[http://hackaday.com/2015/10/09/arming-a-breadboard-everyone-should-program-an-arm/ breadboard]
+[https://fedcsis.org/proceedings/2012/pliks/279.pdf libswd pdf]
+[http://www.nuvoton.com/resource-files/NuLink_Adapter_User_Manual_EN_V1.01.pdf NuLink manual]
+
+'''ftdi232''' [http://www.intra2net.com/en/developer/libftdi/ libftdi][http://rtr.ca/ft232r/ ft232r][http://ftdi-usb-sio.sourceforge.net/ linux ftdi driver]
+[http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT232R.pdf FT232R Datasheet]
+[http://www.ftdichip.com/Support/Documents/AppNotes/AN_135_MPSSE_Basics.pdf MPSSE help]
+[http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT231X.pdf ft231x]
+[http://www.ftdichip.com/Support/Documents/AppNotes/AN_232R-01_Bit_Bang_Mode_Available_For_FT232R_and_Ft245R.pdf 232R-01 Bit Bang]
+
+[http://www.ftdichip.com/Support/Documents/DataSheets/ICs/DS_FT2232H.pdf FT2232H Datasheet]
+[http://www.ftdichip.com/Support/Documents/DataSheets.htm FTDI IC Datasheets]
+[http://hackaday.com/2009/09/22/introduction-to-ftdi-bitbang-mode/ ftdi bitbang]
+
+[http://blog.thisisnotrocketscience.nl/category/software/ PROGRAMMING INTERFACE PROGRESS: SWD JTAG COMMAND SEQUENCES]
+
+==== 芯片 ====
+===== 新塘 =====
+[http://115.159.55.123/wiki/index.php/m054 M054]
+[http://nuvotonnuc140.blogspot.com/ Getting started with M054]
+[http://bbs.21ic.com/iclist-78-1.html 新塘21论坛]
+[http://www.nuvoton-m0.com/forum.php?mod=forumdisplay&fid=44&page=2 新塘牛卧塘论坛]
+
+'''''破解'''''
+[http://www.nuvoton.com/resource-files/AN0001_NuMicro_Cortex-M_Code_Protection_EN_V1.00.pdf nu protection]
+
+==== 应用  ====
+[https://www.mbed.com mbed]
+
+=== Logic Analyzer ===
+[https://github.com/martinling/sigrok-cli sigrok-cli]
+[https://sigrok.org/ sigrok]
+[http://www.dreamsourcelab.com/ ds logic]
+
+
+== X86 ==
+[http://www.hep.wisc.edu/~pinghc/x86AssmTutorial.htm x86 Assemble]
