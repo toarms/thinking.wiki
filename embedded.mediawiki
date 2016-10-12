@@ -1,0 +1,59 @@
+
+== CPU ==
+[http://www.digikey.com/product-detail/en/M054ZBN/M054ZBN-ND/2786707 M054ZBN-ND总览]
+[http://www.nuvoton.com/resource-files/DS_M052_54_BN_EN_Rev1.01.pdf M052_54_BN Datasheet]
+
+=== 新塘 ===
+[http://www.nuvoton-m0.com/forum.php?mod=forumdisplay&fid=44&page=5 nuvoton论坛]
+
+'''Software'''
+[http://www.nuvoton.com.cn/hq/support/tool-and-software/software?__locale=zh 开发板所支持的软件开发包 (Board Support Package, BSP)]
+[https://www.nuvoton.com/hq/support/tool-and-software/development-tool-hardware/development-kit/?__locale=en nuvoton kit]
+[http://www.smartmcu.com/forum.php?mod=viewthread&tid=439 新塘资料]
+[http://blog.chinaunix.net/uid-23480430-id-2169121.html  Nu-Link 仿真/编程器介绍]
+
+'''Doc'''
+[http://www.nuvoton.com/resource-files/NuLink_Adapter_User_Manual_EN_V1.0.pdf Nu-Link Manual]
+[http://www.nuvoton.com/resource-files/EN_ICPTool_User_Guide.pdf ICPTool User Guide]
+
+== sensor ==
+[http://www.digikey.com/product-detail/en/PT908-7B-F/1080-1163-ND/2675654 PT908-7B-F]
+
+== stock ==
+[http://www.sse.com.cn/lawandrules/regulations/csrcannoun/c/3976586.doc 证券期货业网络时钟授时规范 - 上海证券交易所]
+[http://www.sse.com.cn/lawandrules/regulations/csrcannoun/c/3976524.pdf 证券交易数据交换协议 ]
+[http://www.sse.com.cn/lawandrules/regulations/csrcannoun/c/3976523.pdf 证券交易数据交换编解码协议 ]
+
+'''programming'''
+[http://www.temida.si/~bojan/MPS/materials/Data_preparation_for_data_mining.pdf Data preparation for data mining]
+
+'''data'''
+[https://www.hdfgroup.org/HDF5/ HDF5]
+[https://kx.com/software.php kxd]
+
+'''服务商'''
+[http://www.gpstime.com.cn/index.php 福泰特]
+
+==智能家居==
+[http://www.ola.com.cn/product_intr.html ola]
+[http://www.haigeek.com/ 海尔U+]
+
+== 血氧 ==
+[http://www.iasj.net/iasj?func=fulltext&aId=52883 Design And Implementation of Pulse Oximatry Based Computer System]
+[https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/lecture6.pdf neil 2001]
+[https://www.robots.ox.ac.uk/~neil/teaching/lectures/med_elec/notes6.pdf neil 2001 notes]
+
+[https://item.taobao.com/item.htm?spm=a1z10.1-c.w4023-1242844792.13.cL06W4&id=45552891232 可穿戴设备专用超低功耗高精度数字血氧板]
+
+== 航模 ==
+[http://www.ecotrons.com/products/small_engine_fuel_injection_kit/ ecotrons]
+
+== 接包 ==
+[http://115.159.55.123/wiki/index.php/ca_server ca_server]
+
+== 方向 ==
+[https://qdan.me/list/Vsh1VPLdg5YDXieC 远程列表]
+[https://qdan.me/list/VcYGR9YD82kM7kVV 33个网站]
+
+'''模板'''
+[http://www.amobile-solutions.com/ amobile]
