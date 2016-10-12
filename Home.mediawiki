@@ -1,0 +1,89 @@
+Welcome to the thinking wiki!
+== 链接 ==
+[http://115.159.55.123/wiki/index.php/Trade_tool_develop 工具开发]
+
+'''Computer''' [http://115.159.55.123/wiki/index.php/TAOCP TAOCP]
+[http://115.159.55.123/wiki/index.php/mac MAC]
+[http://115.159.55.123/wiki/index.php/Windows windows]
+[http://115.159.55.123/wiki/index.php/Linux linux]
+[http://115.159.55.123/wiki/index.php/TCP_IP TCP/IP]
+[http://115.159.55.123/wiki/index.php/opensource opensource]
+[http://115.159.55.123/wiki/index.php/Secirity Security]
+[http://115.159.55.123/wiki/index.php/python python]
+[http://115.159.55.123/wiki/index.php/C C语言]
+[http://115.159.55.123/wiki/index.php/ui 界面]
+[http://115.159.55.123/wiki/index.php/mcu MCU]
+[http://115.159.55.123/wiki/index.php/other other]
+
+'''硬件'''
+[[http://115.159.55.123/wiki/index.php/device 设备] 
+
+[http://115.159.55.123/wiki/index.php/DNA DNA]
+[http://115.159.55.123/wiki/index.php/crack play]
+[http://115.159.55.123/wiki/index.php/ultrcentrifigator 离心机]
+
+'''Stock'''
+[http://115.159.55.123/wiki/index.php/stock stock]
+
+[http://115.159.55.123/wiki/index.php/theory 理论 ]
+
+[http://115.159.55.123/wiki/index.php/embedded 项目开发]
+[http://115.159.55.123/wiki/index.php/webtemplate 网站模板]
+[http://115.159.55.123/wiki/index.php/emulator 模拟器]
+
+[http://115.159.55.123/wiki/index.php/algorithm 算法]
+
+[http://115.159.55.123/wiki/index.php/music 音乐]
+[http://115.159.55.123/wiki/index.php/bet 博彩]
+
+== DNA ==
+[http://nmshpt.sinano.ac.cn/default.aspx 苏州纳米生化平台]
+
+=== virus ===
+[http://www.virology.ws/2015/07/29/principles-of-virology-fourth-edition/ 病毒学原理4th]
+[http://www.virology.ws/course/ 病毒学课程]
+
+
+=== 搜索 ===
+[http://www.looksmart.com/ looksmart]
+[http://www.qkankan.com/se/index.html 去看看]
+
+== 运维 ==
+[http://115.159.55.123/wiki/index.php/site 运维]
+[http://115.159.55.123/wiki/index.php/i_wiki 智能wiki]
+[http://115.159.55.123/wiki/index.php/xinjiang_fang 新疆房]
+[http://hope.haier.com/ 海尔平台]
+
+== 其他 ==
+[http://115.159.55.123/wiki/index.php/health 健康]
+[https://www.youtube.com/watch?v=GbplqeFiww4 自制dance mat]
+[http://ourcoders.com/ coders]]
+[https://www.v2ex.com/ v2ex]
+[http://freelancer.com/ freelancer]
+[https://freenode.net/ IRC freenode]
+[http://www.yjkjchina.com/index 云检科技]
+
+[http://ctext.org/dao-de-jing/zh 中國哲學書電子化計劃]
+
+
+[http://since1989.org/digitalocean/aliyun-vps-vultr-backdoor-free-bandwidth.html 海外VPS的五个理由]
+
+== tips ==
+ 互助论坛[https://community.shoop.io/forums/ forum]
+[http://tushare.org/ tushare]
+[http://blog.csdn.net/ustbhacker/article/details/8365756 腾讯接口]
+[http://chenpeng.info/html/1058/comment-page-1 新浪接口]
+
+[https://www.sojump.com/ 问卷星]
+
+[http://www.docin.com/p-1366794431.html?qq-pf-to=pcqq.c2c yy]
+
+[http://115.159.55.123/wiki/index.php/sinaapp sinaapp]
+[http://115.159.55.123/wiki/index.php/sinaapp_trade sinaapp_trade]
+[http://115.159.55.123/wiki/index.php/sinaapp_trading sinaapp交易]
+
+== 入门 ==
+* [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:Configuration_settings MediaWiki配置设置列表]
+* [//www.mediawiki.org/wiki/Special:MyLanguage/Manual:FAQ/zh-hans MediaWiki常见问题]
+* [https://lists.wikimedia.org/mailman/listinfo/mediawiki-announce MediaWiki发布邮件列表]
+* [//www.mediawiki.org/wiki/Special:MyLanguage/Localisation#Translation_resources 本地化MediaWiki到您的语言]
