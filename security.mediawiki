@@ -1,0 +1,92 @@
+=== Sites ===
+[http://www.securitytube.net/ securitytube.net]
+[https://hackthissite.org hackthissite]
+[http://bbs.aliyun.com/thread/215.html?spm=5176.bbsr154955.0.0.CgTIMz 阿里云安全论坛]
+[http://www.wdlinux.cn/wdcp/ wdcp]
+[http://www.freebuf.com/ freebuf]
+[http://yunsuo.com.cn 云锁]
+[http://forum.cnsec.org/ 暗组]
+
+[https://www.vulbox.com/ 漏洞盒子]
+
+[http://atic-tw.blogspot.com/ atic]
+
+[https://www.oshadan.com 傻蛋搜索]
+
+[http://www.evil0x.com 邪恶十六进制]
+--------------
+
+===method ===
+[http://drops.wooyun.org/web/12695 通行证]
+[http://drops.wooyun.org/tips/12370 狗汪]
+[http://drops.wooyun.org/tips/16614#more-16614 逆向浅析常见病毒的注入方式系列之一-----WriteProcessMemory]
+[http://drops.wooyun.org/news/16486 移动平台千王之王大揭秘]
+
+'''域名'''
+[http://zt.360.cn/1101061855.php?dtid=1101062514&did=1101650290 动态域名服务商，其中主要的服务商有：ChangeIP、DynDNS、No-IP、Afraid（FreeDNS）、dnsExit等。]
+
+[http://weibo.com/ttarticle/p/show?id=2309404004463361787913 深度揭秘微信地下产业链的形成]
+
+===  Nmap ===
+[https://nmap.org/book/nmap-phases.html Nmap Phases]
+[http://www.epubit.com.cn/book/onlinechapter/30487  外部或内部的主动式信息收集]
+[http://www.freebuf.com/sectool/105524.html 渗透测试工具实战技巧合集]
+
+[http://jvns.ca/blog/2016/06/30/why-do-we-use-the-linux-kernels-tcp-stack/  快速扫描zmap ..]
+----------------
+
+===  Packet ===
+[http://www.microsoft.com/en-us/download/details.aspx?id=44226 Microsoft Message Analyzer]
+==== iptables ====
+[http://www.thegeekstuff.com/scripts/iptables-rules iptables rules]
+
+----------------
+
+=== 加密 ===
+[http://book.huihoo.com/openssl/openssl-cookbook-second-edition-2015.pdf openssl cookbook]
+[https://www.ssllabs.com/ ssl lab]
+[https://upload.wikimedia.org/wikipedia/commons/9/96/Usage-of-Digital-Certificate.svg 证书使用过程wiki图片]
+
+[http://upx.sourceforge.net/ upx]
+
+=== 逆向 ===
+[http://bbs.iosre.com/t/igrimace-hook-root-app/440 颤抖吧，iGrimace！手把手教你hook以root权限运行的App]
+
+===  IDS ===
+[https://www.snort.org/ snort]
+
+-----------------
+
+
+=== NSA ===
+[https://musalbas.com/2016/08/16/equation-group-firewall-operations-catalogue.html 著名伦敦前黑客musalbas已经将免费的那部分全部解读了]
+[https://www.zhihu.com/question/49658687#answer-42628068 美国NSA方程式组织(Equation Group)爆出的事件，将会造成哪些影响？]
+
+=== web ===
+[http://beefproject.com/ beef]
+
+===  Router ===
+[https://www.trustwave.com/Resources/SpiderLabs-Blog/Oops,-I-pwned-your-router---Part-Two/  I pwned your router - Part Two]
+[https://www.youtube.com/watch?v=0duYxPIx8gU 2010 How to Hack Millions of Routers]
+[http://portforward.com/default_username_password/ router default passwd]
+
+[https://securityevaluators.com/knowledge/case_studies/routers/soho_service_hacks.php soho router]
+[http://www.shellshocklabs.com/2015/09/part-1en-hacking-netgear-jwnr2010v5.html netgear hacking]
+
+
+[http://jcjc-dev.com/ jcjc-dev]
+
+'''Camera'''
+[http://www.openipcam.com Open Ip Camera Forum 专门讨论摄像机漏洞]
+
+=== 无线 ===
+[http://www.freebuf.com/sectool/102998.html 无线电硬件安全大牛都用哪些利器？]
+[http://www.freebuf.com/vuls/102593.html 使用HackRF+GNU Radio 破解吉普车钥匙信号]
+[http://www.freebuf.com/articles/wireless/110773.html 使用SDR扫描嗅探GSM网络]
+
+=== 硬件 ===
+[http://drops.wooyun.org/tips/4634 net hunter]
+
+=== 基站 ===
+[http://www.femtochina.com/ FemtoChina]
+[http://www.femtochina.com/a/jishuwendang/20150624/1961.html 浙江移动发现的小基站安全漏洞]
