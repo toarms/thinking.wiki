@@ -1,0 +1,8 @@
+== doc ==
+[http://osxbook.com/book/bonus/ancient/whatismacosx/programming.html mac programming]
+
+
+== malloc ==
+[http://opensource.apple.com//source/libmalloc/libmalloc-53.1.1/src/?spm=5176.100239.blogcont3065.12.NARw6K malloc_source]
+[http://www.cocoawithlove.com/2010/05/look-at-how-malloc-works-on-mac.html mac malloc]
+[https://yq.aliyun.com/articles/3065 iOS内存管理和malloc源码解读]
