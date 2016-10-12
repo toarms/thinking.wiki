@@ -1,0 +1,13 @@
+== books ==
+[http://download.csdn.net/detail/u011287650/5719201 turing 秘密]
+
+
+== net tools ==
+[http://www.epochconverter.com/ utc time]
+
+
+== NTP ==
+[https://www.eecis.udel.edu/~mills/ntp.html Network Time Synchronization Research Project]
+
+== 真实 ==
+[https://www.jisilu.cn/question/75674 王健林：中国房地产泡沫为史上最大 我也想不出调控办法]
