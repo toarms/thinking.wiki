@@ -1,0 +1,31 @@
+== 信息 ==
+[http://www.szse.cn/main/disclosure/ 深圳信息披露]
+
+=== Command mode ===
+ 命令格式: [stock_id] [range] command [args...]
+ 如:  30013 20150607,20160302 print
+
+=== Level 2 ===
+[http://level2.sseinfo.com/buy/index.shtml 上证所level-2]
+[http://wenku.baidu.com/view/c6b6103a647d27284b73514a.html 沪、深证券市场Level-2系统比较研究]
+
+[https://www.jisilu.cn/question/62830 新浪Level2 10档行情/ 逐笔成交明细 Python接口]
+
+[http://www.ciis.com.hk/conference2012_web/comm/1400_YunGao_presentation.ppt 实时信息部近期工作交流2012]
+[http://www.ciis.com.hk/conference2012_web/big5/materials.html 演讲材料]
+[http://www.docin.com/p-1337590771.html 上海交易所运行安全]
+
+[http://www.szse.cn/main/rule/jysywzn/stsv5/ 深圳新一代交易系统专栏 ]
+[http://www.szse.cn/main/files/2014/04/25/070447107564.pdf 深圳新一代PPT]
+
+== 交易 ==
+[http://blog.sina.com.cn/s/blog_63a771430100fqsn.html 武剑锋的技术博客]
+[http://blog.sina.com.cn/s/blog_63a771430100g0vg.html 李大鹏:技术基础与期货交易模式]
+[http://www.world-exchanges.org/home/index.php/statistics/monthly-reports world-exchanges:统计平均每笔交易] 来源:[http://blog.sina.com.cn/s/blog_63a771430100g0vg.html 来源]
+
+== 时间 ==
+[http://blog.sina.com.cn/s/blog_63a771430100g0vg.html  上交所独立日历以及前后台时钟同步机制]
+
+== 基金 ==
+[http://www.sse.com.cn/assortment/fund/lof/home/ LOF:上海]
+[http://www.cfsc.com.cn/doc/hall/businessGuide/kaifangshijijin07.doc LOF:深圳上市开放式基金业务指引]
