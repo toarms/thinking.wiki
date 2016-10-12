@@ -1,0 +1,88 @@
+=== 知识点 ===
+'''Utils''' [http://linux-sxs.org/housekeeping/lscolors.html ls_colors]
+  # append by k
+  LS_COLORS=$LS_COLORS":"'di=34:fi=0:ln=36:pi=5:so=5:bd=5:cd=5:or=31:mi=0:ex=35:*.rpm=90'
+  export LS_COLORS
+
+'''colors''' [https://en.wikipedia.org/wiki/ANSI_escape_code ANSI escape code]
+'''DNS'''
+[http://wiki.ubuntu.org.cn/Bind9%E5%AE%89%E8%A3%85%E8%AE%BE%E7%BD%AE%E6%8C%87%E5%8D%97 ubuntu DNS server]
+[https://www.isc.org/downloads/bind/ bind9]
+---------------------------
+
+==='''Specs'''=== 
+''' ELF '''
+[http://refspecs.linux-foundation.org/LSB_5.0.0/LSB-Core-generic/LSB-Core-generic/sections.html LSB]
+[https://refspecs.linuxbase.org/ linuxbase]
+[https://refspecs.linuxbase.org/elf/elf.pdf tool inerface standard]
+[https://en.wikipedia.org/wiki/Executable_and_Linkable_Format WIKI]
+
+'''DIR'''
+[https://specifications.freedesktop.org/basedir-spec/ XDG basedir spec]
+
+-----------------------
+
+=== '''kernel syscall ''' ===
+[http://syscalls.kernelgrok.com/ kernel syscall]
+
+[http://www.kernelchina.org/node/186 kernel debug]
+
+=== Module ===
+[http://free-electrons.com/doc/network-drivers-lab.pdf network driver lab]
+
+----------------------------
+=== '''Tools''' ===
+[https://www.gnu.org/software/gdb/documentation/ GDB]
+[http://www.yolinux.com/TUTORIALS/GDB-Commands.html GDB-Commands]
+[http://reverseengineering.stackexchange.com/questions/1935/how-to-handle-stripped-binaries-with-gdb-no-source-no-symbols-and-gdb-only-sho no symbols and GDB ]
+[http://www.embeddedlinux.org.cn/html/jishuzixun/201307/08-2594.html core dump1]
+[http://elinux.org/Kdmx kdmx]
+
+[https://github.com/OpenGrok/OpenGrok/wiki/Comparison-with-Similar-Tools ctags等]
+[http://www.cyberciti.biz/tips/linux-core-dumps.html coredumps]
+
+'''bash'''
+[http://freecode.com/projects/bashcompletion/ bash completion]
+
+[https://rivercitylabs.org/install-google-pinyin-on-ubuntu-14-04/ google拼音]
+
+'''tcl'''
+[http://www.tcl.tk/about/history.html TCL history]
+
+'''terminal'''
+[http://ttyplus.com/multi-tabbed-putty/ mtPutty
+[https://sourceforge.net/projects/tcl/files/Tcl/Tcl%202.1/ tcl2]
+
+'''vim'''
+[http://pubs.opengroup.org/onlinepubs/9699919799/utilities/ex.html ex commands]
+
+== net ==
+[https://figomago.wordpress.com/2015/03/14/how-to-run-tcpdump-under-cygwin/ windows cygwin tcpdump]
+
+===== [[git]] =====
+'''server'''
+[https://git-scm.com/book/en/v1/Git-on-the-Server-The-Protocols git server]
+
+''' problems'''
+[http://stackoverflow.com/questions/11128464/git-upload-pack-command-not-found git upload pack command not found]
+
+=== '''doc'''===
+[http://www.bottomupcs.com/ bootomup]
+[https://help.ubuntu.com/community/MacBookAir mac book ubuntu]
+[http://askubuntu.com/questions/462360/macbook-air-how-to-install-a-dual-bootable-ubuntu-14-04-lts air2ubuntu]
+==== gnu ====
+[http://www.gnu.org/prep/standards/html_node/DESTDIR.html#DESTDIR destdir]
+[https://www.gnu.org/software/bash/manual/bashref.html gnu bash]
+[http://www.softpanorama.org/People/Shell_giants/introduction.shtml she'll history]
+
+=== deb ===
+[https://www.debian.org/doc/devel-manuals#maint-guide deb main guide]
+[http://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics manual]
+[http://dep.debian.net/deps/dep3/ deb patch guide]
+[http://www.debian.org/doc/packaging-manuals/fhs/fhs-2.3.html fhs]
+
+=== usb ===
+ # lsusb
+
+== pep ==
+[http://www.hivguidelines.org/wp-content/uploads/2015/08/HIV-Prophylaxis-Following-Occupational-Exposure_8-17-15.pdf pep2015]
