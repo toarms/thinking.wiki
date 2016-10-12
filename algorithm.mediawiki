@@ -1,0 +1,19 @@
+== 项目相关算法 ==
+[https://blog.getpebble.com/2016/06/07/algorithm/  Publishing Pebble’s activity-tracking algorithms]
+
+
+== books ==
+[http://history-computer.com/Library/boole1.pdf the mathmatic of logic]
+[http://www.cs.utexas.edu/~EWD/ Dijkstra Archiv]
+
+
+== bitmap ==
+'''bitmap'''
+[https://en.wikipedia.org/wiki/Bitmap_index wiki:bitmap index]
+[https://sdm.lbl.gov/fastbit/ fastbit]
+[https://en.wikipedia.org/wiki/NoSQL NoSQL]
+[https://sdm.lbl.gov/~kewu/ps/PUB-3161.pdf Notes on Design and Implementation of Compressed Bit Vectors ]
+[https://arxiv.org/pdf/0901.3751.pdf Sorting improves word-aligned bitmap indexes]
+
+== 卡尔曼 ==
+[http://blog.chinaunix.net/uid-26694208-id-3184442.html 卡尔曼滤波的原理说明 ]
