@@ -1,0 +1,14 @@
+== hole punching ==
+[http://www.h3c.com.cn/MiniSite/Technology_Circle/Net_Reptile/The_Five/Home/Catalog/201206/747037_97665_0.htm Punching的实现与应用]
+[http://stackoverflow.com/questions/12359502/udp-hole-punching-not-going-through-on-3g UDP hole punching not going through on 3G]
+[https://github.com/berkus/libnat libnat]
+
+
+== openssl ==
+[http://people.freebsd.org/~syrinx/presentations/openssl/ openssl examples]
+[http://fm4dd.com/openssl/sslconnect.htm ssl connect c]
+
+[https://support.f5.com/kb/en-us/solutions/public/10000/200/sol10209.html  Overview of packet tracing with the ssldump utility]
+
+== libpcap ==
+[http://www.tcpdump.org/papers/bpf-usenix93.pdf libpcap pdf]
