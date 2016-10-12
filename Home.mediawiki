@@ -2,7 +2,7 @@ Welcome to the thinking wiki!
 == 链接 ==
 [http://115.159.55.123/wiki/index.php/Trade_tool_develop 工具开发]
 
-'''Computer''' [http://115.159.55.123/wiki/index.php/TAOCP TAOCP]
+'''Computer''' [https://github.com/toarms/thinking/wiki/TAOCP TAOCP]
 [http://115.159.55.123/wiki/index.php/mac MAC]
 [http://115.159.55.123/wiki/index.php/Windows windows]
 [http://115.159.55.123/wiki/index.php/Linux linux]
