@@ -97,6 +97,7 @@
 
 '''kernel'''
 [https://www.kernel.org/doc/Documentation/kmemleak.txt kmemleak doc]
+[http://beefchunk.com/documentation/sys-programming/malloc/MallocDebug.html malloc debug]
 
 == tools ==
 '''内存''' [http://www.canonware.com/jemalloc/ jemalloc][http://goog-perftools.sourceforge.net/doc/tcmalloc.html tcmalloc]
