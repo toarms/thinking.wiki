@@ -55,6 +55,7 @@
 
 '''vim'''
 [http://pubs.opengroup.org/onlinepubs/9699919799/utilities/ex.html ex commands]
+[http://stackoverflow.com/questions/1878974/redefine-tab-as-4-spaces tab as 4 spaces]
 
 == net ==
 [https://figomago.wordpress.com/2015/03/14/how-to-run-tcpdump-under-cygwin/ windows cygwin tcpdump]
