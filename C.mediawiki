@@ -43,6 +43,9 @@
 
 == 面性对象 ==
 [http://archive.computerhistory.org/resources/text/algol/algol_bulletin/A21/P36.HTM Record handling]
+[http://cs-exhibitions.uni-klu.ac.at/fileadmin/template/documents/text/The_development_of_the_simula_languages.pdf The Development of the SIMULALanguages ]
+ 
+
 == F&Q ==
 [http://c-faq.com/ c FAQ]
 [http://www.frlp.utn.edu.ar/materias/internetworking/apuntes/comp.lang.c%20FAQ/complangcfaq.pdf FAQ_PDF]
