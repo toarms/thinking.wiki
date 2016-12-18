@@ -17,3 +17,9 @@
 
 == 卡尔曼 ==
 [http://blog.chinaunix.net/uid-26694208-id-3184442.html 卡尔曼滤波的原理说明 ]
+
+== 马尔可夫链 ==
+[https://en.wikipedia.org/wiki/Markov_chain Wiki]
+[http://www.thebigquestions.com/markov2.pdf Markov and the birth of chain dependence theory]
+[http://www.maths.usyd.edu.au/u/eseneta/senetamcfinal.pdf Markov and the creation of Markov Chains]
+[http://projects.iq.harvard.edu/files/stat110/files/markov_chains_handout.pdf Markov chains handout]
