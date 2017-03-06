@@ -1,3 +1,7 @@
 [https://journal.r-project.org/archive/2011-1/RJournal_2011-1_Kane~et~al.pdf Analyzing an Electronic Limit Order Book]
+
 [https://www.math.nyu.edu/faculty/avellane/HighFrequencyTrading.pdf High-frequency trading in a limit order book ]
+
 [https://people.maths.ox.ac.uk/porterm/papers/gould-qf-final.pdf Limit order  books]
+
+[https://www.princeton.edu/~rcarmona/download/short_courses/Princeton_June2013/RTG1.pdf Limit Order Books (ppt)]
