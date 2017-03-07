@@ -7,3 +7,5 @@
 [https://www.princeton.edu/~rcarmona/download/short_courses/Princeton_June2013/RTG1.pdf Limit Order Books (ppt)]
 
 [https://arxiv.org/pdf/1104.4596.pdf Price dynamics in a Markovian limit order market]
+
+[http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.139.1085&rep=rep1&type=pdf A stochastic model for order book dynamics]
