@@ -5,3 +5,5 @@
 [https://people.maths.ox.ac.uk/porterm/papers/gould-qf-final.pdf Limit order  books]
 
 [https://www.princeton.edu/~rcarmona/download/short_courses/Princeton_June2013/RTG1.pdf Limit Order Books (ppt)]
+
+[https://arxiv.org/pdf/1104.4596.pdf Price dynamics in a Markovian limit order market]
