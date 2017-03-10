@@ -9,3 +9,5 @@
 [https://arxiv.org/pdf/1104.4596.pdf Price dynamics in a Markovian limit order market]
 
 [http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.139.1085&rep=rep1&type=pdf A stochastic model for order book dynamics]
+
+[http://nullprogram.com/blog/2014/10/21/ C Object Oriented Programming]
