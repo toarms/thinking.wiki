@@ -1,0 +1,1 @@
+https://qtguide.ustclug.org/ch01-02.htm  qt1.2
