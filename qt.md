@@ -7,3 +7,9 @@ https://wiki.qt.io/Writing_Qt_Documentation writing Qt Documentation
 http://events.linuxfoundation.org/sites/events/files/slides/Debugging%20the%20Linux%20Kernel%20with%20GDB.pdf Debugging Linux kernel with GDB
 
 http://www.elinux.org/Debugging_The_Linux_Kernel_Using_Gdb Using GDB
+
+http://ras-software-blog.com/?p=63 TFS  A LINUX CLIENT
+
+https://github.com/Microsoft/team-explorer-everywhere team-explorer-everywhere
+
+http://holymonkey.com/team-foundation-version-control-client-in-linux.html Team Foundation Version Control and the Linux Command Line
