@@ -25,3 +25,5 @@
 [http://projects.iq.harvard.edu/files/stat110/files/markov_chains_handout.pdf Markov chains handout]
 
 [http://www.emis.de/journals/JEHPS/Novembre2006/Markov3pdf.pdf Markov3pdf]
+
+https://www.gnu.org/software/c-graph/ C Graph (convolution)
