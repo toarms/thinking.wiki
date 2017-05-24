@@ -13,3 +13,5 @@ http://ras-software-blog.com/?p=63 TFS  A LINUX CLIENT
 https://github.com/Microsoft/team-explorer-everywhere team-explorer-everywhere
 
 http://holymonkey.com/team-foundation-version-control-client-in-linux.html Team Foundation Version Control and the Linux Command Line
+
+http://nehe.gamedev.net/ OpenGL Qt
