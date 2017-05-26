@@ -14,4 +14,9 @@ https://github.com/Microsoft/team-explorer-everywhere team-explorer-everywhere
 
 http://holymonkey.com/team-foundation-version-control-client-in-linux.html Team Foundation Version Control and the Linux Command Line
 
+
+
+
 http://nehe.gamedev.net/ OpenGL Qt
+
+http://nwalsh.com/comp.fonts/FAQ/ font
