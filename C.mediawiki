@@ -44,6 +44,8 @@
 == 面性对象 ==
 [http://archive.computerhistory.org/resources/text/algol/algol_bulletin/A21/P36.HTM Record handling]
 [http://cs-exhibitions.uni-klu.ac.at/fileadmin/template/documents/text/The_development_of_the_simula_languages.pdf The Development of the SIMULALanguages ]
+
+[https://isocpp.org/std/the-standard C++ standard]
  
 
 == F&Q ==
