@@ -27,3 +27,6 @@
 [http://www.emis.de/journals/JEHPS/Novembre2006/Markov3pdf.pdf Markov3pdf]
 
 https://www.gnu.org/software/c-graph/ C Graph (convolution)
+
+== Deep Learning ==
+[http://neuralnetworksanddeeplearning.com neuralnetworksanddeeplearning]
