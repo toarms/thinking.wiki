@@ -5,3 +5,7 @@
 
 
 [http://www.r-5.org/files/books/trading/speculation/Jesse_Livermore-How_To_Trade_In_Stocks_(1940_original)-EN.pdf How to Trade in Stocks]
+
+[http://www.chinavalue.net/BookSerialise/BookShow.aspx?ArticleID=44599 股爷天下：中国证券市场30年记(第七回 张劲夫主持汇报会 姚依林要紧锣密鼓(一))]
+
+[http://wap.eastmoney.com/3g/news/article,9,406,1,20151001553175248.shtml 没有这帮哥们 就没有今天的股票市场：王岐山 周小川 王波明 高西庆]
