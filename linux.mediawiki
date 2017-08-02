@@ -64,6 +64,7 @@
 ===== [[git]] =====
 '''server'''
 [https://git-scm.com/book/en/v1/Git-on-the-Server-The-Protocols git server]
+[http://eagain.net/articles/git-for-computer-scientists/ Git for Computer Scientists]
 
 ''' problems'''
 [http://stackoverflow.com/questions/11128464/git-upload-pack-command-not-found git upload pack command not found]
