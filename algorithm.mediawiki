@@ -30,3 +30,5 @@ https://www.gnu.org/software/c-graph/ C Graph (convolution)
 
 == Deep Learning ==
 [http://neuralnetworksanddeeplearning.com neuralnetworksanddeeplearning]
+[https://books.google.co.jp/books?id=f9RylgKpHZsC&pg=PR3&hl=zh-CN&source=gbs_selected_pages&cad=2#v=onepage&q&f=false machine learning: an artificial method]
+[http://pan.baidu.com/share/link?uk=1730478110&shareid=233740338 周志华:机器学习]
