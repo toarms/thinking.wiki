@@ -57,3 +57,6 @@
 
 '''模板'''
 [http://www.amobile-solutions.com/ amobile]
+
+== MTD ==
+[http://free-electrons.com/blog/creating-flashing-ubi-ubifs-images/ ubi fs]
