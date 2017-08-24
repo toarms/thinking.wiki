@@ -23,5 +23,4 @@ http://nwalsh.com/comp.fonts/FAQ/ font
 
 https://www.ics.com/blog/how-compile-qt-source-code-linux Qt source compile
 
-== Qt with gdb ==
 [http://silmor.de/qtstuff.printqstring.php printqstring in GDB]
