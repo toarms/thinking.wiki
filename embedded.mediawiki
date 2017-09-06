@@ -66,6 +66,7 @@
 [http://www.gcanbox.com/fsd/canopen/86.html CANopen开发源代码 (广成科技) ]
 [http://www.adfweb.com/home/products/CAN_Ethernet.asp?frompg=matrix_8_1&loc_phy=9061461&k001=e&en-k1=can%20ethernet&d=c&g=17882575569&gclid=EAIaIQobChMI26777fmM1gIV1ggqCh0aNgTkEAAYASAAEgJiYPD_BwE CAN / Ethernet Converter]
 [http://www.hkaco.com/zdh/systec/industrial-communication/interfaces-and-gateways/can-ethernet-gateway-v2.html CAN转以太网网关(虹科)
+[http://www.zlg.cn/can/can/product/id/41.html 以太网转CAN模块(致远电子)]
 
 [https://www.kuebler.com/PDFs/Feldbus_Multiturn/CANopen/busprofil_CAN.pdf can open intro]
 
