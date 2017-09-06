@@ -68,3 +68,4 @@
 
 [https://www.kuebler.com/PDFs/Feldbus_Multiturn/CANopen/busprofil_CAN.pdf can open intro]
 
+[http://www.embeddedhobbyist.com/2015/09/linux-can-development/ linux can development]
