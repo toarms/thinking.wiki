@@ -1,0 +1,2 @@
+[http://www.cnblogs.com/humaoxiao/p/3576732.html 在Mac OS X中搭建STM32开发环境]
+[https://github.com/toarms/stlink stlink-github]
