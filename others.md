@@ -1,0 +1,1 @@
+[https://www.numbeo.com/property-investment/rankings.jsp 房价: price to ratio]
