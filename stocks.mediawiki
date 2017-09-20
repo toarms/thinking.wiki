@@ -2,6 +2,9 @@
 [http://www.sse.com.cn/disclosure/diclosure/public/ 上海信息披露]
 [http://www.szse.cn/main/disclosure/ 深圳信息披露]
 
+== 视角 ==
+880003 平均股价
+
 === Command mode ===
  命令格式: [stock_id] [range] command [args...]
  如:  30013 20150607,20160302 print
