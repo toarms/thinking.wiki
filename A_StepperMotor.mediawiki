@@ -1,1 +1,4 @@
 [http://www.orientalmotor.com/stepper-motors/technology/index.html Technical Articles / White Papers]
+
+== 市场 ==
+[http://bbs.simol.cn/thread-14217-1-2.html 具有预防步进电机丢步的驱动芯片]
