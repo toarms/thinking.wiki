@@ -3,6 +3,8 @@
 [http://www.digikey.com/product-detail/en/M054ZBN/M054ZBN-ND/2786707 M054ZBN-ND总览]
 [http://www.nuvoton.com/resource-files/DS_M052_54_BN_EN_Rev1.01.pdf M052_54_BN Datasheet]
 
+[http://fccr.ucsd.edu/refs/ExploringBeagleBone.pdf ExploringBeagleBone]
+
 === 新塘 ===
 [http://www.nuvoton-m0.com/forum.php?mod=forumdisplay&fid=44&page=5 nuvoton论坛]
 
