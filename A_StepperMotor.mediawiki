@@ -3,6 +3,7 @@
 == 市场 ==
 [http://bbs.simol.cn/thread-14217-1-2.html 具有预防步进电机丢步的驱动芯片]
 [http://www.hamderburg.com/sifudianji.aspx?ColumnId=150 汉德堡电机]
+[https://cn.nanotec.com/fileadmin/files/Application_Notes/Sensorlose_Regelung/sensorless_control_CN.pdf 无传感器步进电机控制]
 
 == 码盘 ==
 [https://s.taobao.com/search?q=h9731&imgfile=&commend=all&ssid=s5-e&search_type=item&sourceId=tb.index&spm=a21bo.50862.201856-taobao-item.1&ie=utf8&initiative_id=tbindexz_20170925 H9731]
