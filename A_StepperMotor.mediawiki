@@ -2,9 +2,10 @@
 
 == 市场 ==
 [http://bbs.simol.cn/thread-14217-1-2.html 具有预防步进电机丢步的驱动芯片]
-[http://www.hamderburg.com/sifudianji.aspx?ColumnId=150 汉德堡电机]
 [https://cn.nanotec.com/fileadmin/files/Application_Notes/Sensorlose_Regelung/sensorless_control_CN.pdf 无传感器步进电机控制]
 
+[http://www.hamderburg.com/sifudianji.aspx?ColumnId=150 汉德堡电机]
+[https://www.google.co.jp/search?hl=ja&dcr=0&biw=1262&bih=585&q=site%3Ahttps%3A%2F%2Fcn.nanotec.com%2Ffileadmin+filetype%3Apdf&oq=site%3Ahttps%3A%2F%2Fcn.nanotec.com%2Ffileadmin+filetype%3Apdf&gs_l=psy-ab.3...59910732.59916509.0.59916606.23.21.0.0.0.0.427.3187.0j8j4j1j1.14.0....0...1.1.64.psy-ab..10.4.1096...0j0i4k1j0i131k1.0._T4GyN8Uhdg 汉德堡pdf]
 == 码盘 ==
 [https://s.taobao.com/search?q=h9731&imgfile=&commend=all&ssid=s5-e&search_type=item&sourceId=tb.index&spm=a21bo.50862.201856-taobao-item.1&ie=utf8&initiative_id=tbindexz_20170925 H9731]
 
