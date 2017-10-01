@@ -79,6 +79,7 @@
 '''regex'''
 [http://www.pcre.org/ PCRE]
 [https://www.gnu.org/software/gnulib/manual/html_node/posix_002degrep-regular-expression-syntax.html#posix_002degrep-regular-expression-syntax  GNU regex]
+[http://www.cs.princeton.edu/courses/archive/spr09/cos333/beautiful.html A regex Matcher]
 
 '''hash'''
 [http://troydhanson.github.io/uthash/ uthash]
