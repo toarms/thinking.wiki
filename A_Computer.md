@@ -9,6 +9,6 @@
 
 [C语言](C)
 
-[CAN](p_CAN)
+[CAN](CAN)
 
-[电子](p_electronics.md)
+[电子](p_electronics)
