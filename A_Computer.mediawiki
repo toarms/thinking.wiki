@@ -1,1 +1,1 @@
-[MAC mac.mediawiki]
+[MAC file:mac.mediawiki]
