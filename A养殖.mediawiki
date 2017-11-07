@@ -15,8 +15,8 @@
 [https://zhuanlan.zhihu.com/p/26579702 DIY 自动过柱机]
 
 [https://detail.1688.com/offer/520688950425.html 二手微型水泵]
-
-== 传感器
+[http://www.iwakicustompumps.com/CATALOGS/IALT00226_MDG.pdf MDG-R2BB24-03A]
+== 传感器 ==
 	1. 水温
 	2. 氧气含量
 
