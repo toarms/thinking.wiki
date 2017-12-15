@@ -1,3 +1,6 @@
+== 人工智能 ==
+[http://valser.org/thread-757-1-1.html 百度百家：盘点机器学习领域的五大流派]
+
 == 项目相关算法 ==
 [https://blog.getpebble.com/2016/06/07/algorithm/  Publishing Pebble’s activity-tracking algorithms]
 
