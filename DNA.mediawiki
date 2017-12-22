@@ -8,6 +8,7 @@
 
 '''CRISPR'''
 [http://zlab.mit.edu/publications.html 张峰lab]
+[http://evolve.harvard.edu/ David.Liu Lab]
 
 == ngs software tools ==
 [https://www.biostars.org/p/8685/ Which Are The Best Collections Of Bioinformatics Tools For Ngs Analysis ]
