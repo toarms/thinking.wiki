@@ -38,6 +38,8 @@
 [http://www.embeddedlinux.org.cn/html/jishuzixun/201307/08-2594.html core dump1]
 [http://elinux.org/Kdmx kdmx]
 
+[https://www.mediawiki.org/wiki/Manual:Backing_up_a_wiki/zh 备份mediawiki]
+
 [https://github.com/OpenGrok/OpenGrok/wiki/Comparison-with-Similar-Tools ctags等]
 [http://www.cyberciti.biz/tips/linux-core-dumps.html coredumps]
 
