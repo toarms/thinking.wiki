@@ -1,0 +1,15 @@
+
+测试了一下case:
+	1. Expert 下发MS Type参数，MS 收到，并且保存在EEPROM中。 －－测试结果: 通过
+	2. Expert 下发MS Numbering pattern参数，MS收到，bing保存在EEPROM中。
+			－－ 测试结果: 通过
+	3. Expert 下发Yarn Count 参数，MS收到，并且保存爱EEPROM中。 －－ 测试结果：通过
+	4. MS 监测到某锭位产生End break, 并上报给Expert. 通过
+	5. Expert 在30分钟内检测到2次某锭位产生EndBreak, 下发Off Quality, MS收到并设置相应标志。 通过
+	6. Expert 监测并设置rogue状态。 通过
+	7. Expert 监测并设置Idle状态。通过
+
+	通过几天的测试与学习，了解了纱线的生产过程，doff的过程等原来不清楚的地方。
+	
+	在测试中，Expert下发的有些参数，需要通过调试器来观察和确认。建议把这些参数可以在Ring Tool中显示，
+	这样可以在后续的测试中便捷和快速的确认。
