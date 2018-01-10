@@ -14,6 +14,7 @@
 [https://www.biostars.org/p/8685/ Which Are The Best Collections Of Bioinformatics Tools For Ngs Analysis ]
 
 [https://www.sequencing.uio.no/events/2011/nsc_course_2011_files/NSC_2011_Illumina_fastqAndQC.pdf Illumina FastQ]
+[http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/Content/Vault/Informatics/Sequencing_Analysis/BS/swSEQ_mBS_FASTQFiles.htm FASTQFiles]
 
 [http://clusterflow.io/ clusterflow]
 
