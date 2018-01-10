@@ -13,6 +13,8 @@
 == ngs software tools ==
 [https://www.biostars.org/p/8685/ Which Are The Best Collections Of Bioinformatics Tools For Ngs Analysis ]
 
+[https://www.sequencing.uio.no/events/2011/nsc_course_2011_files/NSC_2011_Illumina_fastqAndQC.pdf Illumina FastQ]
+
 [http://clusterflow.io/ clusterflow]
 
 == ngs hardware tools ==
