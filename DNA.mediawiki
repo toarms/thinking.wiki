@@ -10,6 +10,8 @@ liyang@ivdc.chinacdc.cn
 [https://github.com/keylabivdc/VIP VIP in github]
 [https://groups.google.com/forum/#!forum/virus-identification-pipeline google group]
 [https://www.biostars.org/p/138943/ Tool: NGS Data Analysis Pipeline for Virus Identification]
+[http://www.pubhealth.org.cn/uploadfiles/img/file/20150623/20150623142941544154.pdf 宏基因组二代测序数据的病毒鉴定
+自动化分析流程]
 
 [https://www.frontiersin.org/articles/10.3389/fmicb.2017.01710/full Editorial: Virus Discovery by Metagenomics: The (Im)possibilities]
 
