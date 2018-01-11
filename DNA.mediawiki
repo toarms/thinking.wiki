@@ -8,8 +8,9 @@
 [https://www.nature.com/articles/srep23774 Altmetric: 13Citations: 9More detail]
 [https://github.com/keylabivdc/VIP VIP in github]
 [https://groups.google.com/forum/#!forum/virus-identification-pipeline google group]
-
 VIP: an integrated pipeline for metagenomics of virus identification and discovery
+ liyang@ivdc.chinacdc.cn
+ [https://www.biostars.org/p/138943/ Tool: NGS Data Analysis Pipeline for Virus Identification]
 
 [https://www.frontiersin.org/articles/10.3389/fmicb.2017.01710/full Editorial: Virus Discovery by Metagenomics: The (Im)possibilities]
 
