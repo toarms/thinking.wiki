@@ -13,6 +13,9 @@ liyang@ivdc.chinacdc.cn
 [http://www.pubhealth.org.cn/uploadfiles/img/file/20150623/20150623142941544154.pdf 宏基因组二代测序数据的病毒鉴定
 自动化分析流程]
 
+'''VIP related'''
+[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274504/ Virus Identification in Unknown Tropical Febrile Illness Cases Using Deep Sequencing]
+
 [https://www.frontiersin.org/articles/10.3389/fmicb.2017.01710/full Editorial: Virus Discovery by Metagenomics: The (Im)possibilities]
 
 [http://www.nature.com/nature/dna50/archive.html  Double helix: 50 years of 脱氧核糖核酸, Nature]
