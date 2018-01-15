@@ -27,6 +27,7 @@ liyang@ivdc.chinacdc.cn
 == Taxonomy 分类学 ==
 [http://tolweb.org/tree/ tree of life]
 [https://en.wikipedia.org/wiki/Kingdom_%28biology%29 Kingdom(biology)]
+[http://bio-mirror.im.ac.cn/ bio-mirror]
 == ngs software tools ==
 [https://www.biostars.org/p/8685/ Which Are The Best Collections Of Bioinformatics Tools For Ngs Analysis ]
 
