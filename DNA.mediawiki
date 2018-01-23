@@ -28,6 +28,7 @@ liyang@ivdc.chinacdc.cn
 '''Virus'''
 [http://www.ecologica.cn/stxb/ch/html/2016/16/stxb201501210170.htm 病毒生态学研究进展]
 [http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003987 西班牙的Rodriguez-Valera教授实验室利用宏基因组测序技术,测定了超过1000种海洋病毒的遗传序列,发现了208种为新的海洋噬菌体]
+[http://www.pnas.org/content/111/29/10714.full.pdf Hurwitz等采用比较基因组学和网络分析方法分析了海洋病毒群体的生态驱动模型]
 
 == Taxonomy 分类学 ==
 [http://tolweb.org/tree/ tree of life]
