@@ -48,6 +48,7 @@ liyang@ivdc.chinacdc.cn
 [http://biocurious.org/ biocurious.org]
 [http://diybio.org/ diybio]
 [http://genspace.org/ genspace]
+[https://github.com/hurwitzlab Hurwitzlab@github]
 
 [https://hackaday.com/2013/09/23/openfuge-an-open-source-centrifuge/ open-fuge]
 [http://forum.arduino.cc/index.php?topic=202640.0 hack ad HDD to create a entrifuge]
