@@ -16,6 +16,7 @@ liyang@ivdc.chinacdc.cn
 '''VIP related'''
 [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3274504/ Virus Identification in Unknown Tropical Febrile Illness Cases Using Deep Sequencing]
 [https://www.ncbi.nlm.nih.gov/books/NBK148949/ NCBI history]
+[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5557516/ MetaMeta: integrating metagenome analysis tools to improve taxonomic profiling]
 
 [https://www.frontiersin.org/articles/10.3389/fmicb.2017.01710/full Editorial: Virus Discovery by Metagenomics: The (Im)possibilities]
 
