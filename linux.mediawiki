@@ -5,6 +5,7 @@
   export LS_COLORS
 
 '''colors''' [https://en.wikipedia.org/wiki/ANSI_escape_code ANSI escape code]
+
 '''DNS'''
 [http://wiki.ubuntu.org.cn/Bind9%E5%AE%89%E8%A3%85%E8%AE%BE%E7%BD%AE%E6%8C%87%E5%8D%97 ubuntu DNS server]
 [https://www.isc.org/downloads/bind/ bind9]
@@ -67,6 +68,8 @@
  echo 1 | sudo tee /proc/sys/net/ipv4/ip_forward
  sudo iptables -t nat -A PREROUTING -p udp -i enp48s0  --dport 2872 -j DNAT --to-destination 10.130.70.161:2872
  sudo iptables -t nat -A POSTROUTING -p udp -o enp0s25 -j MASQUERADE
+
+[https://askubuntu.com/questions/579231/whats-the-difference-between-prerouting-and-forward-in-iptables iptable graph]
 
 
 ===== [[git]] =====
