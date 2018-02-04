@@ -5,7 +5,7 @@
 [https://www.irphe.fr/~clanet/otherpaperfile/articles/Hooke/N0098770_PDF_1_331.pdf {Hooke pdf}]
 
 '''VIP'''
-liyang@ivdc.chinacdc.cn
+liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [https://www.nature.com/articles/srep23774 VIP: an integrated pipeline for metagenomics of virus identification and discovery]
 [https://github.com/keylabivdc/VIP VIP in github]
 [https://groups.google.com/forum/#!forum/virus-identification-pipeline google group]
