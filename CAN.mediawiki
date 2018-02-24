@@ -6,3 +6,8 @@
 
 == PSG ==
 [https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3877189/ Automatic Detection of Whole Night Snoring Events Using Non-Contact Microphone]
+
+=== papers ===
+[http://www.face-rec.org/algorithms/Boosting-Ensemble/decision-theoretic_generalization.pdf A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting*]
+[http://rob.schapire.net/papers/explaining-adaboost.pdf Explaining-adaBoost]
+[http://www.site.uottawa.ca/~stan/csi5387/boost-tut-ppr.pdf A Short Introduction to Boosting]
