@@ -11,3 +11,4 @@
 [http://www.face-rec.org/algorithms/Boosting-Ensemble/decision-theoretic_generalization.pdf A Decision-Theoretic Generalization of On-Line Learning and an Application to Boosting*]
 [http://rob.schapire.net/papers/explaining-adaboost.pdf Explaining-adaBoost]
 [http://www.site.uottawa.ca/~stan/csi5387/boost-tut-ppr.pdf A Short Introduction to Boosting]
+[http://web.mit.edu/6.435/www/Valiant84.pdf A theory of Learning(1984)]
