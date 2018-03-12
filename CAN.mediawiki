@@ -12,3 +12,6 @@
 [http://rob.schapire.net/papers/explaining-adaboost.pdf Explaining-adaBoost]
 [http://www.site.uottawa.ca/~stan/csi5387/boost-tut-ppr.pdf A Short Introduction to Boosting]
 [http://web.mit.edu/6.435/www/Valiant84.pdf A theory of Learning(1984)]
+
+=== PAC ===
+[https://cis.temple.edu/~giorgio/cis587/readings/pac.html PAC Learning]
