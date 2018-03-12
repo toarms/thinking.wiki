@@ -18,8 +18,10 @@
 [https://sdm.lbl.gov/~kewu/ps/PUB-3161.pdf Notes on Design and Implementation of Compressed Bit Vectors ]
 [https://arxiv.org/pdf/0901.3751.pdf Sorting improves word-aligned bitmap indexes]
 
-== 卡尔曼 ==
+== 信号处理 ==
+=== 卡尔曼 ===
 [http://blog.chinaunix.net/uid-26694208-id-3184442.html 卡尔曼滤波的原理说明 ]
+[https://wenku.baidu.com/view/28aaf753964bcf84b8d57b37.html 维纳滤波]
 
 == 马尔可夫链 ==
 [https://en.wikipedia.org/wiki/Markov_chain Wiki]
