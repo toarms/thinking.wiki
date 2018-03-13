@@ -3,6 +3,7 @@
 
 == 信号处理 == 
 [http://person.hst.aau.dk/enk/ST8/wavelet_tutotial.pdf the wavelet tutorial]
+[http://www.drdobbs.com/digital-signal-filtering-in-c/184401859?pgno=1 digital-signal-filtering-in-c]
 
 [http://gtwavelet.bme.gatech.edu/wp/kidsA.pdf wavelets for kids]
 [http://www.zhihu.com/question/22864189 能不能通俗的讲解下傅立叶分析和小波分析之间的关系？]
