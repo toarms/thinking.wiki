@@ -72,6 +72,10 @@
 
 [https://askubuntu.com/questions/579231/whats-the-difference-between-prerouting-and-forward-in-iptables iptable graph]
 
+'''HDMI'''
+[https://elinux.org/Beagleboard:BeagleBoneBlack_HDMI beagleBond HDMI]
+[https://ubuntuforums.org/showthread.php?t=2222602 fbdev vs modesetting]
+
 
 ===== [[git]] =====
 '''server'''
