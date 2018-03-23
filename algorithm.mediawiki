@@ -38,5 +38,7 @@ https://www.gnu.org/software/c-graph/ C Graph (convolution)
 [https://books.google.co.jp/books?id=f9RylgKpHZsC&pg=PR3&hl=zh-CN&source=gbs_selected_pages&cad=2#v=onepage&q&f=false machine learning: an artificial method]
 [http://pan.baidu.com/share/link?uk=1730478110&shareid=233740338 周志华:机器学习]
 
+[https://hacks.mozilla.org/2017/09/rnnoise-deep-learning-noise-suppression/ RNNoise NS]
+
 == logic ==
 [https://ia802706.us.archive.org/0/items/investigationofl00boolrich/investigationofl00boolrich.pdf the law of thought]
