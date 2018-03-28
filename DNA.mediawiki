@@ -28,6 +28,8 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [https://www.nature.com/articles/d41586-018-03358-3 Nature:Machine learning spots treasure trove of elusive viruses]
 [http://www-scf.usc.edu/~renj/ Ren Jie]
 [http://www.iflscience.com/health-and-medicine/ai-helps-scientists-discover-almost-6000-new-viruses/ news]
+[https://microbiomejournal.biomedcentral.com/articles/10.1186/s40168-017-0283-5 paper]
+[https://github.com/jessieren/VirFinder github]
 
 '''CRISPR'''
 [http://zlab.mit.edu/publications.html 张峰lab]
