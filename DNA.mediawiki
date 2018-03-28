@@ -24,6 +24,11 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 
 [http://www.nature.com/nature/dna50/archive.html  Double helix: 50 years of 脱氧核糖核酸, Nature]
 
+'''AI virus'''
+[https://www.nature.com/articles/d41586-018-03358-3 Nature:Machine learning spots treasure trove of elusive viruses]
+[http://www-scf.usc.edu/~renj/ Ren Jie]
+[http://www.iflscience.com/health-and-medicine/ai-helps-scientists-discover-almost-6000-new-viruses/ news]
+
 '''CRISPR'''
 [http://zlab.mit.edu/publications.html 张峰lab]
 [http://evolve.harvard.edu/ David.Liu Lab]
