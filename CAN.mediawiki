@@ -16,5 +16,12 @@
 === PAC ===
 [https://cis.temple.edu/~giorgio/cis587/readings/pac.html PAC Learning]
 
+=== Audio ===
+'''beagleBone'''
+ sudo apt-get install pulseaudio
+ pactl info
+
 == snore ==
 [http://www1.icsi.berkeley.edu/Speech/papers/gelbart-ms/pointers/ wiener filter source]
+[https://git.xiph.org/rnnoise.git rnnoise]
+
