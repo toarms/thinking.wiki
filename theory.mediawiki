@@ -32,6 +32,9 @@
 [https://math.byu.edu/~grant/courses/cantor1874.pdf On a Property of the Class of all Real Algebraic Numbers]
 [http://settheory.net/ settheory.net]
 
+'''Statistical'''
+[http://www.buttelake.com/corr.htm correlation history]
+
 == 计算机  ==
 [http://www.linfo.org/thompson.html thompson: bottom up]
 
