@@ -1,0 +1,8 @@
+== go ==
+
+Go has a set of 36 predeclared identifiers: these contain the names of elementary types and some basic built-in functions;
+
+ append bool 	byte 		cap 		close 	complex complex64 	complex128 	uint16
+ copy   false 	float32		float64		imag	int		int8 		int16		uint32
+ int32	int64	iota		len			make	new		nil			panic		uint64
+ print	println	real		recover		string	true	uint		uint8		uintptr
