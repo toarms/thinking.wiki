@@ -31,6 +31,10 @@
 === Module ===
 [http://free-electrons.com/doc/network-drivers-lab.pdf network driver lab]
 
+=== apt ===
+apt list --installed		//查看安装包
+dpkg -L golang-1.6-go		//查看安装文件
+
 ----------------------------
 === '''Tools''' ===
 [https://www.gnu.org/software/gdb/documentation/ GDB]
