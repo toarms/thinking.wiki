@@ -40,5 +40,7 @@ https://www.gnu.org/software/c-graph/ C Graph (convolution)
 
 [https://hacks.mozilla.org/2017/09/rnnoise-deep-learning-noise-suppression/ RNNoise NS]
 
+learning is contructing or modifying representations of what is experieced.
+
 == logic ==
 [https://ia802706.us.archive.org/0/items/investigationofl00boolrich/investigationofl00boolrich.pdf the law of thought]
