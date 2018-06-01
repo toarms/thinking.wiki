@@ -103,6 +103,9 @@ http://events17.linuxfoundation.org/sites/events/files/slides/SoftwareUpdateForE
 [https://www.gnu.org/software/bash/manual/bashref.html gnu bash]
 [http://www.softpanorama.org/People/Shell_giants/introduction.shtml she'll history]
 
+== Tcl ==
+[http://www.invece.org/tclwise/lists.html tcl tutorial]
+
 === deb ===
 [https://www.debian.org/doc/devel-manuals#maint-guide deb main guide]
 [http://www.debian.org/doc/manuals/debian-faq/ch-pkg_basics manual]
