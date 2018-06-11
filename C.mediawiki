@@ -27,6 +27,7 @@
 [https://books.google.com/books?hl=zh-CN&lr=&id=KCOuGztKVgcC&oi=fnd&pg=PA1&dq=The+Calculi+of+Lambda-Conversion&ots=rE6WFzCBQA&sig=gKT1XOlv944ofRjqCsSNxm9U70A#v=onepage&q=The%20Calculi%20of%20Lambda-Conversion&f=false The Calculi of Lambda-conversion]
 
 [http://www.paulgraham.com/articles.html PaulGraham]
+[http://library.readscheme.org/page1.html Guy Steele & Gerald sussman]
 
 '''ML'''
 [https://en.wikipedia.org/wiki/ML_(programming_language) ML language]
