@@ -13,6 +13,9 @@
 == 界面 ==
  1. 信息框：方便查看公告，重大相关新闻等影响价格的消息
 
+== Design ==
+[https://gist.github.com/rainly/2462914 通达信格式]
+
 === Level 2 ===
 [http://level2.sseinfo.com/buy/index.shtml 上证所level-2]
 [http://wenku.baidu.com/view/c6b6103a647d27284b73514a.html 沪、深证券市场Level-2系统比较研究]
