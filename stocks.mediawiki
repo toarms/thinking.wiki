@@ -16,6 +16,9 @@
 == Design ==
 [https://gist.github.com/rainly/2462914 通达信格式]
 
+==reference==
+[https://github.com/toby20130333/QStockCharts simple QtCharts]
+
 === Level 2 ===
 [http://level2.sseinfo.com/buy/index.shtml 上证所level-2]
 [http://wenku.baidu.com/view/c6b6103a647d27284b73514a.html 沪、深证券市场Level-2系统比较研究]
