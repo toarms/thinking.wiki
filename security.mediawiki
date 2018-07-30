@@ -51,6 +51,7 @@
 
 === 逆向 ===
 [http://bbs.iosre.com/t/igrimace-hook-root-app/440 颤抖吧，iGrimace！手把手教你hook以root权限运行的App]
+[https://www.blackhat.com/docs/us-14/materials/us-14-Oh-Reverse-Engineering-Flash-Memory-For-Fun-And-Benefit-WP.pdf 逆向NAND]
 
 ===  IDS ===
 [https://www.snort.org/ snort]
