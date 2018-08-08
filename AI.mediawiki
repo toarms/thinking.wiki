@@ -1,2 +1,3 @@
 == AI ==
 [https://huanqiukexue.com/a/qianyan/More_than_Science/2016/0113/25931.html 逻辑与人生：一颗数学巨星的陨落]
+[http://neuralnetworksanddeeplearning.com/index.html Neural network and deep learning教程]
