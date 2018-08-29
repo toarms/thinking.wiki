@@ -87,6 +87,9 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [http://www.nature.com/nm/journal/vaop/ncurrent/pdf/nm.4184.pdf zika现有药物治疗]
 [http://www.nature.com/nm/journal/vaop/ncurrent/full/nm.4184.html 2]
 
+== 工具==
+[https://www.researchgate.net/scientific-contributions/71882361_Werner_Jenni Bern werner: Automated Counting of Bacterial Colony Forming Units on Agar Plates]
+
 == other ==
 [http://www.zoo.ox.ac.uk/people/view/wang_h.htm wanghui主页]
 [http://www.sibet.cas.cn/xshd/201503/t20150310_4319865.html 学术报告——运用高通量测序技术检测和研究病毒]
