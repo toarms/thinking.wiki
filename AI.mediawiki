@@ -2,3 +2,4 @@
 [https://huanqiukexue.com/a/qianyan/More_than_Science/2016/0113/25931.html 逻辑与人生：一颗数学巨星的陨落]
 [http://neuralnetworksanddeeplearning.com/index.html Neural network and deep learning教程]
 [https://handong1587.github.io/ 目标识别HANDONG blog]
+[https://www.learnopencv.com/image-recognition-and-object-detection-part1/ object detection]
