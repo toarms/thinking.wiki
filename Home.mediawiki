@@ -47,6 +47,7 @@ Welcome to the thinking wiki!
 === 搜索 ===
 [http://www.looksmart.com/ looksmart]
 [http://www.qkankan.com/se/index.html 去看看]
+[https://www.onlinevideoconverter.com/zh/video-converter youtube-mp3]
 
 == 运维 ==
 [http://115.159.55.123/wiki/index.php/site 运维]
