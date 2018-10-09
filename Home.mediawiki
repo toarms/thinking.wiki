@@ -80,6 +80,7 @@ Welcome to the thinking wiki!
 [http://blog.csdn.net/ustbhacker/article/details/8365756 腾讯接口]
 [http://chenpeng.info/html/1058/comment-page-1 新浪接口]
 [https://www.onlinevideoconverter.com/zh/video-converter youtube-dl]
+[https://jupyter.org/ juptyer笔记本]
 
 [https://www.sojump.com/ 问卷星]
 
