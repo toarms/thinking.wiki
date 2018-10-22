@@ -30,6 +30,7 @@
 
 === Module ===
 [http://free-electrons.com/doc/network-drivers-lab.pdf network driver lab]
+[https://askubuntu.com/questions/140126/how-do-i-install-and-configure-a-dhcp-server DHCP server]
 
 === apt ===
 apt list --installed		//查看安装包
