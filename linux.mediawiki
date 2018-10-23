@@ -115,6 +115,8 @@ http://events17.linuxfoundation.org/sites/events/files/slides/SoftwareUpdateForE
 
 === usb ===
  # lsusb
+ # for Moxa usb serial
+  sudo modprobe usbserial vendor=0x110a product=0x1150
 
 == pep ==
 [http://www.hivguidelines.org/wp-content/uploads/2015/08/HIV-Prophylaxis-Following-Occupational-Exposure_8-17-15.pdf pep2015]
