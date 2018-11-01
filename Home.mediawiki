@@ -63,6 +63,8 @@ Welcome to the thinking wiki!
 [http://freelancer.com/ freelancer]
 [https://freenode.net/ IRC freenode]
 [http://www.yjkjchina.com/index 云检科技]
+[https://www.memeorandum.com/ 新闻]
+[https://www.realclearpolitics.com/ real clear politics]
 
 [http://ctext.org/dao-de-jing/zh 中國哲學書電子化計劃]
 
