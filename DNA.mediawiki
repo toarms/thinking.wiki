@@ -53,6 +53,7 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/Content/Vault/Informatics/Sequencing_Analysis/BS/swSEQ_mBS_FASTQFiles.htm FASTQFiles]
 
 [http://clusterflow.io/ clusterflow]
+[https://www.biostarhandbook.com/ BioStar]
 
 == ngs hardware tools ==
 [http://digitalassets.lib.berkeley.edu/roho/ucb/text/ berkeley文档,包括schachman:离心机]
