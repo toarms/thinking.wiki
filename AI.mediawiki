@@ -3,3 +3,4 @@
 [http://neuralnetworksanddeeplearning.com/index.html Neural network and deep learning教程]
 [https://handong1587.github.io/ 目标识别HANDONG blog]
 [https://www.learnopencv.com/image-recognition-and-object-detection-part1/ object detection]
+[https://develnoter.blogspot.com/2012/05/integrating-opencv-in-qt-gui.html opencv & Qt]
