@@ -96,6 +96,7 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [https://www.researchgate.net/scientific-contributions/71882361_Werner_Jenni Bern werner: Automated Counting of Bacterial Colony Forming Units on Agar Plates]
 [https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0054072 OpenCFU, a New Free and Open-Source Software ]
 [http://lifepatch.org/MiCAM MiCAM is a digital microscope kit]
+[https://biobook.ctfile.com/dir/17939197-29102043-7890eb/ 生物相关书籍]
 
 == other ==
 [http://www.zoo.ox.ac.uk/people/view/wang_h.htm wanghui主页]
