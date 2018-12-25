@@ -81,6 +81,7 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [https://twitter.com/microbeminded2 twitter:amy]
 [http://u.osu.edu/viruslab/ lab:Sullivan]
 [http://ivirus.us/available-tools/ tools:iVirus]
+[https://nanoporetech.com/resource-centre/rapid-sequencing-multiple-rna-viruses-their-native-form?ite=1129&ito=1611&itq=64426599-02a2-47d7-8e3e-fffec9b18c40&itx%5Bidio%5D=39432 minION virus]
 
 
 
