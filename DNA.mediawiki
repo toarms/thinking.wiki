@@ -83,6 +83,8 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [http://ivirus.us/available-tools/ tools:iVirus]
 [https://nanoporetech.com/resource-centre/rapid-sequencing-multiple-rna-viruses-their-native-form?ite=1129&ito=1611&itq=64426599-02a2-47d7-8e3e-fffec9b18c40&itx%5Bidio%5D=39432 minION virus]
 
+[https://www.nature.com/articles/nbt.4060 minION nature]
+
 
 
 [http://www2.mlo-online.com/features/201112/tips-from-the-clinical-experts/the-quest-for-the-500-dollar-home-molecular-biology-laboratory.aspx The quest for the $500 home lab]
