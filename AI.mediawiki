@@ -5,3 +5,7 @@
 [https://www.learnopencv.com/image-recognition-and-object-detection-part1/ object detection]
 [https://develnoter.blogspot.com/2012/05/integrating-opencv-in-qt-gui.html opencv & Qt]
 [https://www.cs.toronto.edu/~kriz/ Alex homepage]
+
+=== CFU ===
+[https://cellprofiler.org/releases/ cellprofiler]
+[https://www.researchgate.net/publication/325020943_AutoCellSeg_Robust_automatic_colony_forming_unit_CFUcell_analysis_using_adaptive_image_segmentation_and_easy-to-use_post-editing_techniques AutoCellSeg]
