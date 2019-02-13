@@ -24,3 +24,6 @@ http://nwalsh.com/comp.fonts/FAQ/ font
 https://www.ics.com/blog/how-compile-qt-source-code-linux Qt source compile
 
 [http://silmor.de/qtstuff.printqstring.php printqstring in GDB]
+
+
+http://amin-ahmadi.com/2018/03/29/how-to-read-process-and-display-videos-using-qt-and-opencv/ qt & opencv
