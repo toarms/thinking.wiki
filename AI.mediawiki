@@ -9,6 +9,9 @@
 === CFU ===
 [https://cellprofiler.org/releases/ cellprofiler]
 [https://www.researchgate.net/publication/325020943_AutoCellSeg_Robust_automatic_colony_forming_unit_CFUcell_analysis_using_adaptive_image_segmentation_and_easy-to-use_post-editing_techniques AutoCellSeg]
+[https://academic.oup.com/bioinformatics/article/33/13/2020/3045025 fastER paper]
+[https://www.bsse.ethz.ch/csd/software/faster.html fastER software]
+[https://gitlab.com/csd.ethz/fastER fastER gitlab]
 ==== 参考产品 ====
 [https://www.uvp.com/colony-doc-it colony doc]
 [https://www.stemcell.com/stemvision.html stemvision]
