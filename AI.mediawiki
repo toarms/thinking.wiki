@@ -9,3 +9,6 @@
 === CFU ===
 [https://cellprofiler.org/releases/ cellprofiler]
 [https://www.researchgate.net/publication/325020943_AutoCellSeg_Robust_automatic_colony_forming_unit_CFUcell_analysis_using_adaptive_image_segmentation_and_easy-to-use_post-editing_techniques AutoCellSeg]
+==== 参考产品 ====
+[https://www.uvp.com/colony-doc-it colony doc]
+[https://www.stemcell.com/stemvision.html stemvision]
