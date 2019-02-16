@@ -96,6 +96,7 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 == 开源 ==
 [https://github.com/broadinstitute/viral-ngs broadinstitute viral ngs]
 [https://www.broadinstitute.org/science/projects/gscid/genomic-sequencing-center-infectious-diseases gscid]
+[https://github.com/simroux/VirSorter virSorter]
 
 == medical ==
 [http://news.bioon.com/article/6676255.html 巴尔的摩的免疫工程疗法]
