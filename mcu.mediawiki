@@ -83,6 +83,9 @@
 [http://bbs.21ic.com/iclist-78-1.html 新塘21论坛]
 [http://www.nuvoton-m0.com/forum.php?mod=forumdisplay&fid=44&page=2 新塘牛卧塘论坛]
 
+==== STM32 ====
+[https://www.carminenoviello.com/2015/03/02/how-to-use-stm32-nucleo-serial-port/ virtual uart]
+
 '''''破解'''''
 [http://www.nuvoton.com/resource-files/AN0001_NuMicro_Cortex-M_Code_Protection_EN_V1.00.pdf nu protection]
 
