@@ -1,0 +1,4 @@
+== lens resource ==
+[https://sherlock-photography.github.io/canon-extension-tube/ Cannon extension tube]
+[https://www.dyxum.com/dforum/emount-electronic-protocol-reverse-engineering_topic119522_page12.html E-mount electronic protocol reverse engineering]
+[https://www.dpreview.com/forums/post/56186515 EMount sigrok]
