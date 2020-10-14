@@ -25,6 +25,7 @@
 
 '''bring up '''
 [http://www.ese.wustl.edu/~xuan.zhang/ese566_files/slides/lec21.pdf ARM Cortex M0 Basics ]
+[https://books.google.com/books?id=T9heqSaErCcC&pg=PA284&lpg=PA284&dq=arm+nostartfiles&source=bl&ots=eQtvC8Fb-A&sig=ACfU3U22CjehVSmvWMLnUBML9tdHkg8YpQ&hl=zh-CN&sa=X&ved=2ahUKEwiFsen1gt7hAhVTfXAKHYOBA8IQ6AEwCXoECAkQAQ#v=onepage&q=arm%20nostartfiles&f=false gcc -nostartfiles 参数详解]
 
 ----------------------
 
@@ -38,6 +39,7 @@
 
 '''objdump'''
 [https://answers.launchpad.net/gcc-arm-embedded/+question/242626 objdump armv7]
+[http://pramode.net/fosstronics/minimal-c-program.txt STM32F103RB minimal]
 
 '''Disassemly'''
 [http://www.capstone-engine.org/ CapStone]
@@ -81,11 +83,15 @@
 [http://bbs.21ic.com/iclist-78-1.html 新塘21论坛]
 [http://www.nuvoton-m0.com/forum.php?mod=forumdisplay&fid=44&page=2 新塘牛卧塘论坛]
 
+==== STM32 ====
+[https://www.carminenoviello.com/2015/03/02/how-to-use-stm32-nucleo-serial-port/ virtual uart]
+
 '''''破解'''''
 [http://www.nuvoton.com/resource-files/AN0001_NuMicro_Cortex-M_Code_Protection_EN_V1.00.pdf nu protection]
 
 ==== 应用  ====
 [https://www.mbed.com mbed]
+[https://microdynamics.github.io/ MicroDynamics四轴飞行器]
 
 === Logic Analyzer ===
 [https://github.com/martinling/sigrok-cli sigrok-cli]

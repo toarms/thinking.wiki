@@ -4,6 +4,9 @@
 [http://www.packer34.freeserve.co.uk/rememberingfranciscrickacelebration.htm rememberingfranciscrickacelebration]
 [https://www.irphe.fr/~clanet/otherpaperfile/articles/Hooke/N0098770_PDF_1_331.pdf {Hooke pdf}]
 
+=== 分子 ===
+[http://www.axellab.columbia.edu/publications.php.html Axel lab]
+
 '''VIP'''
 liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [https://www.nature.com/articles/srep23774 VIP: an integrated pipeline for metagenomics of virus identification and discovery]
@@ -39,6 +42,8 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [http://www.ecologica.cn/stxb/ch/html/2016/16/stxb201501210170.htm 病毒生态学研究进展]
 [http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003987 西班牙的Rodriguez-Valera教授实验室利用宏基因组测序技术,测定了超过1000种海洋病毒的遗传序列,发现了208种为新的海洋噬菌体]
 [http://www.pnas.org/content/111/29/10714.full.pdf Hurwitz等采用比较基因组学和网络分析方法分析了海洋病毒群体的生态驱动模型]
+[https://twitter.com/DaviPaez DaviPaez twitter]
+[https://journals.plos.org/plospathogens/article?id=10.1371/journal.ppat.1006771 Heros need weapons]
 
 == Taxonomy 分类学 ==
 [http://tolweb.org/tree/ tree of life]
@@ -51,6 +56,7 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [http://support.illumina.com/content/dam/illumina-support/help/BaseSpaceHelp_v2/Content/Vault/Informatics/Sequencing_Analysis/BS/swSEQ_mBS_FASTQFiles.htm FASTQFiles]
 
 [http://clusterflow.io/ clusterflow]
+[https://www.biostarhandbook.com/ BioStar]
 
 == ngs hardware tools ==
 [http://digitalassets.lib.berkeley.edu/roho/ucb/text/ berkeley文档,包括schachman:离心机]
@@ -72,6 +78,20 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [http://hackteria.org/wiki/index.php/DIY_microscopy Diy microscopy]
 
 [http://biocurious.org/projects/ biocrious 项目]
+[http://www.virus-x.eu virusx]
+[https://twitter.com/Lab_Sullivan twitter:Lab Sullivan]
+[https://twitter.com/simroux_virus twitter:simroux_virus]
+[https://twitter.com/microbeminded2 twitter:amy]
+[http://u.osu.edu/viruslab/ lab:Sullivan]
+[http://ivirus.us/available-tools/ tools:iVirus]
+[https://nanoporetech.com/resource-centre/rapid-sequencing-multiple-rna-viruses-their-native-form?ite=1129&ito=1611&itq=64426599-02a2-47d7-8e3e-fffec9b18c40&itx%5Bidio%5D=39432 minION virus]
+
+[https://www.nature.com/articles/nbt.4060 minION nature]
+
+[http://syntheticyeast.org/designs/alterations/ SC2.0合成酵母]
+[http://www.merckmillipore.com/CN/zh/life-science-research/cell-analysis-flow-cytometry/scepter-cell-counter/w2ib.qB.Ly4AAAE_Pc1kifKu,nav?ReferrerURL=https%3A%2F%2Fcn.bing.com%2F&bd=1 SC2.0]
+[http://www.yiqi.com/zt5696/product_177690.html Countess® II FL全自动细胞计数仪]
+
 
 
 [http://www2.mlo-online.com/features/201112/tips-from-the-clinical-experts/the-quest-for-the-500-dollar-home-molecular-biology-laboratory.aspx The quest for the $500 home lab]
@@ -80,6 +100,7 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 == 开源 ==
 [https://github.com/broadinstitute/viral-ngs broadinstitute viral ngs]
 [https://www.broadinstitute.org/science/projects/gscid/genomic-sequencing-center-infectious-diseases gscid]
+[https://github.com/simroux/VirSorter virSorter]
 
 == medical ==
 [http://news.bioon.com/article/6676255.html 巴尔的摩的免疫工程疗法]
@@ -92,6 +113,9 @@ liyang@ivdc.chinacdc.cn yang_li89@outlook.com
 [https://www.researchgate.net/scientific-contributions/71882361_Werner_Jenni Bern werner: Automated Counting of Bacterial Colony Forming Units on Agar Plates]
 [https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0054072 OpenCFU, a New Free and Open-Source Software ]
 [http://lifepatch.org/MiCAM MiCAM is a digital microscope kit]
+[https://biobook.ctfile.com/dir/17939197-29102043-7890eb/ 生物相关书籍]
+[http://muchong.com/t-12211565-1-authorid-7662207 生物sciece]
+[https://www.thingiverse.com/thing:1483 dremelfuge]
 
 == other ==
 [http://www.zoo.ox.ac.uk/people/view/wang_h.htm wanghui主页]

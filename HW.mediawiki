@@ -1,0 +1,8 @@
+== PCB ==
+[https://www.seeedstudio.com/ seed]
+[https://lceda.cn 立创]
+
+== 加工 ==
+[https://sz.news.fang.com/open/27167623.html 深圳“双华+富士康”]
+[https://www.pchintl.com/ 普诚华信息科技]
+[https://www.seeedstudio.com/ 深圳矽递科技]

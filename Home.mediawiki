@@ -63,13 +63,17 @@ Welcome to the thinking wiki!
 [http://freelancer.com/ freelancer]
 [https://freenode.net/ IRC freenode]
 [http://www.yjkjchina.com/index 云检科技]
+[https://www.memeorandum.com/ 新闻]
+[https://www.realclearpolitics.com/ real clear politics]
 
 [http://ctext.org/dao-de-jing/zh 中國哲學書電子化計劃]
+[http://blog.sina.com.cn/s/blog_6c0703270101unea.html 关于合成研发的思考]
 
 '''刘鹤'''
 [http://www.zjs.org.cn/zsys/20170417/0417206816.html 重磅好文：深度解剖中央经济决策层核心人物刘鹤的经济思路]
 [http://chuansong.me/n/1031808152694 刘鹤：创新是高于一般经济道理的大道理-《大国的兴衰》]
 [http://blog.sina.com.cn/s/articlelist_1459332725_0_1.html chenming blog]
+[https://www.secretchina.com/news/gb/2019/01/19/882362.html 中国印钞2019]
 
 
 [http://since1989.org/digitalocean/aliyun-vps-vultr-backdoor-free-bandwidth.html 海外VPS的五个理由]
