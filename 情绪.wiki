@@ -23,6 +23,14 @@
 - 1. 急于得到认可,反馈，否则就会生气？ (自信心降低导致?)
 	(2020.12.15)
 
+- 原因 (两者同时存在？ 哪个重要， 哪个容易解 ):	// 2020.12.16
+	1. 注意力集中在自己身上 
+		-> 继而，难以转换角色，从对方角度考虑，导致对全局判断失误
+		-> 继而，急于得到认可，正向反馈，否则容易生气
+			
+	2. 情绪冷漠导致
+
+
 - reference
  精神分裂症的药物治疗：急性期与维持期治疗2020
  https://www.uptodate.com/contents/zh-Hans/pharmacotherapy-for-schizophrenia-acute-and-maintenance-phase-treatment/print 
